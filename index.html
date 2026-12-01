@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="description" content="Studio Remi is a new London interior design studio. Our concept projects show how we take a home from first idea and pencil sketch to finished, beautifully designed rooms." />
+<title>Studio Remi | Interior Design London</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f5f1ea;--paper:#fbfaf7;--ink:#181817;--muted:#716b64;--muted-dark:#4f4943;--muted-light:#bdb8b1;--line:#d9d1c6;--oxblood:#7b2e22;--sage:#6c7565;--stone:#c8b9a7;--gold:#b59668;--serif:"DM Serif Display","Iowan Old Style","Baskerville","Times New Roman",serif;--sans:"Raleway",system-ui,-apple-system,Arial,sans-serif;--shell:min(1280px,calc(100% - 64px));}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:400 15px/1.65 var(--sans)}img{width:100%;display:block}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}
+.shell{width:var(--shell);margin:auto}.eyebrow{font-size:10px;letter-spacing:.27em;text-transform:uppercase;font-weight:600;color:var(--oxblood)}h1,h2,h3,h4{font-family:var(--serif);font-weight:400;letter-spacing:-.035em;margin-top:0}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:1px solid var(--ink);font-size:10px;letter-spacing:.16em;text-transform:uppercase;transition:.25s;background:transparent;cursor:pointer}.btn.dark{background:var(--ink);color:#fff}.btn:hover{transform:translateY(-2px)}
+header{height:86px;position:sticky;top:0;background:rgba(251,250,247,.95);backdrop-filter:blur(12px);z-index:50;border-bottom:1px solid rgba(24,24,23,.08)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.logo-wrap{display:flex;align-items:center;gap:0;flex-shrink:0}.logo-wrap img{width:260px;height:auto;object-fit:contain;display:block}.wordmark{font-family:var(--serif);font-size:21px;letter-spacing:.14em;text-transform:uppercase}nav{display:flex;gap:25px;align-items:center}nav a{font-size:10px;letter-spacing:.14em;text-transform:uppercase}nav .book{padding:10px 14px;border:1px solid var(--ink)}.menu{display:none;background:none;border:0;font-size:24px}
+.hero{min-height:720px;position:relative;overflow:hidden;background:var(--cream)}.hero-slide{position:absolute;inset:0;display:grid;grid-template-columns:42% 58%;opacity:0;transition:opacity .8s ease;pointer-events:none}.hero-slide.active{opacity:1;pointer-events:auto}.hero-copy{display:flex;align-items:center;padding:72px 8vw 72px max(32px,calc((100vw - 1280px)/2));background:var(--cream);position:relative}.hero-copy:after{content:"";position:absolute;right:-1px;top:12%;bottom:12%;width:1px;background:rgba(24,24,23,.12)}.hero-copy-inner{max-width:520px}.hero h1{font-size:clamp(58px,6vw,92px);line-height:.91;margin:16px 0 25px}.hero p{max-width:470px;color:var(--muted);font-size:16px;margin:0 0 28px}.hero-image{position:relative;overflow:hidden}.hero-image img{height:100%;object-fit:cover}.hero-style{position:absolute;left:28px;bottom:24px;background:rgba(251,250,247,.9);padding:11px 15px;font-size:10px;letter-spacing:.18em;text-transform:uppercase}.hero-controls{position:absolute;z-index:6;left:calc(42% + 25px);bottom:23px;display:flex;gap:8px}.hero-dot{width:30px;height:2px;border:0;background:rgba(255,255,255,.45);padding:0}.hero-dot.active{background:#fff}.hero-count{position:absolute;right:24px;top:24px;z-index:6;background:rgba(24,24,23,.58);color:#fff;padding:9px 12px;font-size:10px;letter-spacing:.16em}
+.intro{padding:105px 0}.intro-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:90px;align-items:end}.intro h2{font-size:58px;line-height:.98;margin:12px 0 0}.intro-copy p{color:var(--muted);max-width:580px}.intro-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:34px}.stat{padding-top:14px;border-top:1px solid var(--line)}.stat b{font-family:var(--serif);font-size:28px;font-weight:400}.stat span{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.1em}
+.founder{padding:100px 0;background:#ece6dc}.founder-grid{display:grid;grid-template-columns:.78fr 1.22fr;gap:86px;align-items:center}.founder-photo img{aspect-ratio:4/5;object-fit:cover;object-position:center top}.founder-copy h2{font-size:58px;line-height:.98;margin:12px 0 25px}.founder-copy p{max-width:630px;color:#5d564f}.founder-quote{font-family:var(--serif);font-size:25px!important;line-height:1.3;color:var(--ink)!important;border-left:none;padding-left:0;margin:28px 0}
+.disciplines{padding:110px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:50px;margin-bottom:45px}.section-head h2{font-size:55px;line-height:.98;margin:12px 0 0;max-width:690px}.section-head p{max-width:460px;color:var(--muted)}.discipline-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.discipline{border:1px solid var(--line);padding:42px;min-height:360px;display:flex;flex-direction:column}.disc-num{font-family:var(--serif);font-size:42px;color:var(--gold)}.discipline h3{font-size:36px;margin:16px 0 8px}.discipline p{color:var(--muted)}.discipline ul{padding-left:18px;margin-top:auto;color:#4f4943}
+
+.distinction{padding:110px 0;background:#f1ece4}.distinction .section-head{margin-bottom:54px}.distinction .section-head h2{max-width:760px}.distinction-intro{max-width:455px;color:var(--muted);font-size:16px;margin:0 0 3px}.distinction-head{align-items:end}.distinction-head>div{max-width:760px}.distinction-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.distinction-card{background:var(--paper);border:1px solid var(--line);padding:44px;display:flex;flex-direction:column;min-height:590px;position:relative;overflow:hidden}.distinction-card:before{content:"";position:absolute;left:0;top:0;width:100%;height:4px;background:var(--oxblood)}.distinction-card:nth-child(2):before{background:var(--sage)}.distinction-icon{width:62px;height:62px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;margin-bottom:28px;color:var(--oxblood)}.distinction-card:nth-child(2) .distinction-icon{color:var(--sage)}.distinction-icon svg{width:31px;height:31px;stroke:currentColor;fill:none;stroke-width:1.4}.distinction-kicker{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:11px}.distinction-card h3{font-size:36px;line-height:1.05;margin:0 0 18px}.distinction-card p{color:var(--muted);margin:0 0 23px}.distinction-card ul{padding-left:18px;margin:4px 0 0;color:#4f4943}.distinction-card li{margin:9px 0}.tenancy-note{margin-top:22px!important;padding-top:18px;border-top:1px solid var(--line);font-size:12px!important;color:#7a736c!important;font-style:italic}.distinction-num{position:absolute;right:28px;top:26px;font-family:var(--serif);font-size:34px;color:rgba(24,24,23,.12)}
+.styles{padding:105px 0;background:#171817;color:#fff}.styles .eyebrow{color:#caae87}.styles .section-head p{color:#bdb8b1}.styles-tabs{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 30px}.tab{border:1px solid rgba(255,255,255,.28);background:transparent;color:#fff;padding:10px 14px;font-size:9px;letter-spacing:.15em;text-transform:uppercase;cursor:pointer}.tab.active{background:#fff;color:#171817}.style-panel{height:0;overflow:hidden;opacity:0;transition:opacity .4s ease}.style-panel.active{height:auto;overflow:visible;opacity:1}.style-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:14px}.style-grid .big{grid-row:span 2;min-height:670px}.style-grid figure{margin:0;position:relative;min-height:328px;overflow:hidden;background:#2a2a29}.style-grid img{position:absolute;inset:0;height:100%;object-fit:cover;transition:transform .6s}.style-grid figure:hover img{transform:scale(1.03)}.style-grid figcaption{position:absolute;left:18px;bottom:16px;background:rgba(18,18,17,.72);padding:9px 12px;font-size:9px;text-transform:uppercase;letter-spacing:.14em}.style-note{display:grid;grid-template-columns:1fr 1fr;gap:25px;padding:28px 0 4px}.style-note h3{font-size:40px;margin:0}.style-note p{margin:0;color:#bdb8b1}
+.process{padding:105px 0}.process-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}.step{padding:30px 26px 25px 0;border-right:1px solid var(--line)}.step:last-child{border-right:0;padding-left:26px}.step:not(:first-child){padding-left:26px}.step span{color:var(--oxblood);font-family:var(--serif);font-size:25px}.step h3{font-size:27px;margin:28px 0 10px}.step p{color:var(--muted);font-size:14px}
+.cta{padding:90px 0;background:var(--oxblood);color:#fff}.cta-grid{display:grid;grid-template-columns:1fr .8fr;gap:70px;align-items:end}.cta h2{font-size:62px;line-height:.94;margin:12px 0 0}.cta p{color:#f0ddd7;max-width:520px}.cta .btn{border-color:#fff;color:#fff;margin-top:14px}
+.contact{padding:100px 0}.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}.contact h2{font-size:54px;margin:12px 0 22px}.contact-details p{color:var(--muted)}.contact-details a{display:block;margin:8px 0}form{display:grid;grid-template-columns:1fr 1fr;gap:15px}label{font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}input,select,textarea{width:100%;margin-top:7px;border:0;border-bottom:1px solid var(--line);background:transparent;padding:13px 2px;outline:none}textarea{min-height:110px;resize:vertical}.full{grid-column:1/-1}form .btn{justify-self:start;margin-top:12px}
+footer{padding:45px 0 22px;background:#121311;color:#fff}.foot{display:grid;grid-template-columns:1.4fr .6fr .6fr;gap:50px}.brand img{width:260px;max-width:100%;margin-bottom:18px;display:block;background:rgba(255,255,255,.96);padding:14px 18px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.18)}footer h4{font:600 9px/1 var(--sans);text-transform:uppercase;letter-spacing:.18em;color:#aaa49d}footer a,footer p{display:block;color:#d3cfca;font-size:13px;margin:7px 0}.copyright{margin-top:38px;padding-top:17px;border-top:1px solid rgba(255,255,255,.12);font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#8f8b85;display:flex;justify-content:space-between}
+.reveal{opacity:0;transform:translateY(18px);transition:.7s}.reveal.on{opacity:1;transform:none}
+@media(max-width:900px){:root{--shell:min(100% - 38px,1280px)}nav{display:none}.menu{display:block}.hero{min-height:760px}.hero-slide{grid-template-columns:1fr;grid-template-rows:44% 56%}.hero-copy{padding:55px 32px 35px}.hero h1{font-size:58px}.hero-controls{left:24px}.intro-grid,.founder-grid,.cta-grid,.contact-grid{grid-template-columns:1fr;gap:45px}.discipline-grid{grid-template-columns:1fr}.distinction-grid{grid-template-columns:1fr}.style-grid{grid-template-columns:1fr 1fr}.style-grid .big{grid-column:1/-1;grid-row:auto;min-height:520px}.process-grid{grid-template-columns:1fr 1fr}.step:nth-child(2){border-right:0}.step{border-bottom:1px solid var(--line)}.foot{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){:root{--shell:calc(100% - 28px)}header{height:74px}.logo-wrap img{width:170px;height:auto}.wordmark{font-size:17px}.hero{min-height:720px}.hero-slide{grid-template-rows:48% 52%}.hero h1{font-size:46px}.hero p{font-size:14px}.hero-style{left:14px;bottom:14px}.section-head{display:block}.distinction-card{padding:32px 26px;min-height:auto}.section-head h2,.intro h2,.founder-copy h2,.contact h2{font-size:43px}.intro-stats{grid-template-columns:1fr}.style-grid{grid-template-columns:1fr}.style-grid .big{grid-column:auto;min-height:420px}.style-grid figure{min-height:360px}.style-note{grid-template-columns:1fr}.process-grid{grid-template-columns:1fr}.step,.step:not(:first-child),.step:last-child{padding:25px 0;border-right:0}form{grid-template-columns:1fr}.full{grid-column:auto}.foot{grid-template-columns:1fr}.copyright{display:block}}
+
+.intro-grid{grid-template-columns:.9fr 1.1fr;align-items:center;gap:78px}.intro-copy h2{font-size:58px;line-height:.98;margin:12px 0 25px}.intro-copy p{color:var(--muted);max-width:590px}.about-link{display:inline-flex;margin-top:18px;padding-bottom:5px;border-bottom:1px solid var(--oxblood);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--oxblood);transition:.25s}.about-link:hover{opacity:.72}.intro-media img{width:100%;aspect-ratio:1.28/1;object-fit:cover;box-shadow:0 24px 60px rgba(37,31,26,.12)}
+@media(max-width:900px){.intro-grid{grid-template-columns:1fr;gap:42px}.intro-media{order:2}}
+
+/* Carousel redesign: full-bleed image with transparent text overlay */
+.hero{min-height:760px;background:#171512;color:#fff}
+.hero-slide{display:block;position:absolute;inset:0;opacity:0;transition:opacity .9s ease;pointer-events:none}
+.hero-slide.active{opacity:1;pointer-events:auto}
+.hero-image{position:absolute;inset:0;z-index:0;overflow:hidden}
+.hero-image img{width:100%;height:100%;object-fit:cover;filter:brightness(.76) saturate(.96) contrast(1.03)}
+.hero-slide:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(18,15,13,.68) 0%,rgba(18,15,13,.42) 38%,rgba(18,15,13,.10) 72%,rgba(18,15,13,.02) 100%);pointer-events:none}
+.hero-copy{position:absolute;z-index:3;left:max(32px,calc((100vw - 1280px)/2));top:50%;transform:translateY(-50%);display:block;width:min(580px,calc(100% - 80px));padding:0;background:transparent;color:#fff}
+.hero-copy:after{display:none}
+.hero-copy-inner{max-width:580px}
+.hero .eyebrow{color:rgba(255,255,255,.82)}
+.hero h1{color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.20)}
+.hero p{color:rgba(255,255,255,.90);text-shadow:0 1px 18px rgba(0,0,0,.18)}
+.hero .btn{border-color:rgba(255,255,255,.72);color:#fff;background:transparent}
+.hero .btn:hover{background:rgba(255,255,255,.12)}
+.hero .btn.dark{background:#fff;color:#191714;border-color:#fff}
+.hero .btn.dark:hover{background:rgba(255,255,255,.88)}
+.hero-style{z-index:4;left:auto;right:28px;bottom:26px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.48);padding:9px 13px;backdrop-filter:none}
+.hero-controls{z-index:6;left:max(32px,calc((100vw - 1280px)/2));bottom:28px}
+.hero-count{z-index:6;right:28px;top:26px;background:transparent;color:#fff;padding:0}
+@media(max-width:900px){
+  .hero{min-height:720px}
+  .hero-slide{display:block}
+  .hero-copy{left:28px;top:auto;bottom:96px;transform:none;width:calc(100% - 56px);padding:0}
+  .hero-image{inset:0}
+  .hero-slide:after{background:linear-gradient(0deg,rgba(18,15,13,.72) 0%,rgba(18,15,13,.28) 55%,rgba(18,15,13,.08) 100%)}
+  .hero-controls{left:28px;bottom:28px}
+  .hero-style{right:20px;bottom:22px}
+}
+@media(max-width:600px){
+  .hero{min-height:690px}
+  .hero-copy{left:20px;bottom:92px;width:calc(100% - 40px)}
+  .hero h1{font-size:44px}
+  .hero p{font-size:14px;max-width:92%}
+  .hero-style{display:none}
+  .hero-controls{left:20px;bottom:24px}
+  .hero-count{right:20px;top:20px}
+}
+
+@media (max-width:980px){}@media (max-width:760px){}
+
+/* ===== V2: PHASE 1 — CSS ENHANCEMENTS ===== */
+
+/* 1a. Card hover lift + shadow */
+.discipline,.distinction-card{transition:transform .35s ease,box-shadow .35s ease}
+.discipline:hover,.distinction-card:hover{transform:translateY(-6px);box-shadow:0 16px 40px rgba(37,31,26,.14)}
+
+/* 1b. Button fill animation */
+.btn{position:relative;overflow:hidden;z-index:1}
+.btn::before{content:"";position:absolute;inset:0;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .4s cubic-bezier(.4,0,.2,1);z-index:-1}
+.btn:hover::before{transform:scaleX(1)}
+.btn:hover{color:#fff;border-color:var(--ink)}
+.btn.dark::before{background:#fff}
+.btn.dark:hover{color:var(--ink)}
+.hero .btn::before{background:rgba(255,255,255,.18)}
+.hero .btn:hover{color:#fff;border-color:rgba(255,255,255,.72)}
+.hero .btn.dark::before{background:rgba(255,255,255,1)}
+.hero .btn.dark:hover{color:var(--ink);border-color:#fff}
+.cta .btn::before{background:#fff}
+.cta .btn:hover{color:var(--oxblood);border-color:#fff}
+
+/* 1c. Nav link underline animation */
+nav a{position:relative}
+nav a:not(.book)::after{content:"";position:absolute;bottom:-2px;left:0;width:100%;height:1.5px;background:var(--oxblood);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+nav a:not(.book):hover::after{transform:scaleX(1)}
+
+/* 1d. Contact link hover animation */
+.contact-details a{position:relative;display:inline-block}
+.contact-details a::after{content:"";position:absolute;bottom:0;left:0;width:100%;height:1px;background:var(--oxblood);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+.contact-details a:hover::after{transform:scaleX(1)}
+
+/* 1e. Input focus animations */
+label{position:relative}
+label::after{content:"";position:absolute;bottom:0;left:50%;width:0;height:1.5px;background:var(--oxblood);transition:width .35s ease,left .35s ease}
+label:focus-within::after{width:100%;left:0}
+
+/* 1f. Paper grain texture */
+.intro,.distinction,.process,.contact{position:relative}
+.intro::before,.distinction::before,.process::before,.contact::before{content:"";position:absolute;inset:0;opacity:.06;pointer-events:none;background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAAAAACPAi4CAAAQS0lEQVR42gFAEL/vADkMjH1yRzQs2BAPL293DWXWcOWOA1HYro5Pbqw0L8Ixt7CHFus/wSiWuWIjF3SUKHczwo7oulO9tWuIJFd9U+wAwopwphx1EKHNiSFsoWz/yupJh0d+htvMuXBG/C4YOE5R2CDFw++ABTqIrjmW3lDoAYZbNphlTr9SAKX6CTm5nQB6HXsoK/gjQEHzVIfYbGafzL/g5z1+cyCtCnVwAyQedSIQqSR5jvhtQ/J88tBhMDHctdjS7xsyH86tN39iYeVHANhdjux/JuIyGQcveVXQ+PZtzR5UwgHHh+iS2PlPYZdvHR+gHRn0UB0pXyMieM49fhQp1qGFaKB6h8pDmeqhJQQA6jMlbYdDsiN9vZFQ4JoEmTVEhzs2T4uQa69oh/qAGi/YjRYBqkKGUuLaBDkmTBK9S9xBFZ26FLdrfzS10E95UwBa0wxbqtJ/iFE3wxPwcWbrs5x0cgxizKiOI46zzKkOO4VbhxM33rCg3zvFYYIW3wBkutwjqaA/mZ7Rp86XQWLXAMJZms8Am5Jr3KTu4uJt8lYrkasveJ5zZUsMF33zJenUY8T9zHxLAjbZcFrtGX8+6UTtouLa5FHz5oR+jfh6jOEAJ5J4i6ujKUZNdsRObSDU0Knu1B9p18cKwvQDtJjH1nD5cIvf+A7HrM9U70ENyQ0q20XsXRmFwqds6Keswo7XgQAp8Akas3IjFA9+ZgpOekDyOm/ug7xVOlOfNw2fwMtlJnw0mj0Vsdu9I64G1/o23bnrTt5aivfu34mlfSyO5nztAMKsDv2mXflstYSuj40FYSt70Pp78/vlCC+Wcc98nLzysNmptOiKnIB2PWKhPV5ibveNkDNjl3S4W5oHQIwXG5UAQPs0BpHw9eGuXhqB9DohzfslG01Mmyt/PNVzwubimNucHjJqbIcpUHpYJlAB0ebwlRB2k5DoJHeHZdk6c0yISAAkHlSdk+A/75vOi/zgKRTdpYANLnUKiRRZ8OKOXN/7LvCy0aqkNVKo0v2TzRLoLaGBpTvOAOzTG2C5/+IaaIhDAJPg+D4OelGfB9AvczrsPE7/lYvU9/F86UrEYUUjjdSuiAGQmPpM5PewqsHppGB6xHfSFqLyw8VN/RJAqTPhM+kAB0nRTybwh63LKajCovkSI3iTdC7eMjPjVZkOF6Yclre/3Ep90lxXWSjDe/5JduyC64IE7pNQJeKwmdmA6ZplxAD3NnnDt5eXC8qMBBn+knW0cGGARjEUnuERukMul6fUWWZDu4tUg/aXrTrvJkhzy7suygeHP+i8hsO+N3fxDKdxACDtmtE7RxcTm/w7MXhFxui91k/UMvrQjxC9b+PjeLkyvLcfy41hPugubAoZqnxAaSNqbneoSwGNSkKAWTgNQwcAt3mlCFmHGkDXOiDz5bk353EWmuoPH/XN2jf74yUppEshQIymw5bo3DI6btzndNOt6MzUMKDaoIK/TvIiLisv3QAxvkIeqD7Stdgak5+0NWxP9nI3s7w6jnPbDYgOXIuerbMDXEnNI0gPLm7A1uiuUL2fpisaT1AZKYvi2fji1ItuADqw3DiR+Z0XcMocA2iabEaClKc9A/7cWULCdbUkyxXfCesnoNvP1ZQ6zwqmV+u5Ld82fN/NKMqerXGqVic6Y7IAs0t4NEqDZVhOJlr87eWloU3hIvDim4wctCWe7OcTHbySJy7E7BXmYKTzTR/mNK8rWBR+4OBRur6QxtGtGqshqAAwxZGBTKopSLOeyEIrnsCoQS/YuQm5nlxtrvhic0ZPJ5czE6xDwE5TXFTgFtK6eeOR5Xd6nvBjvOHskMPWUmZGAIAa9r40P5EqUovmS98uceayDdQbyr94xSm/cg6jMqtKRhOS8Ufw5QIoCYNuTNg4k3maPhh61uogOP8Ie0mV2wAAtHvVXyu4IgrH8BbGv4EItiKwezWqRBa0rVnt9V1FIOoSlmcWZhWhnsvygRJhkrYYqYs/vN/M4cWtX/7+vIgq2QAo3FyWpDQop5ec5NpV47PkFbTejB0mz7pRD0ngEUAieLu5xBBO5r2+4ydGu8ugjn86DV//xjyGheRtkvtmPkUlAOdY4yyjsSGUmVBZuXI+Zkd5/A24vO9CLCGey/XS0SVAoiXm7rBBXULdHD9Om1RSpXOxkSiAZIxAmy9WTlesFQ4AKReHa9UP/pSa933PmOglHlDh1PftaK5JoKOwzEK9NqN77j6I5n5IMRmUxNZ/UaegYVH/7/+d/gsuyep7brQYGQCQ/fCSBDfcRIe7zrsXzRpjuZMlxeaPPEExyb+tu0llzRQXE0aq8ulMR6ejU8mZrPqZ8wi8qTjVnQ3yh3Qa9VfCAEt8EDhhCeGg1k3TaNLxH0ZqpvTAoFjrr7WH92J+jphzmJNq+qL1soyTPsLKsEqUFZMoseKD9W1niotGN3p8GXMAdxoz06nxM0YCUNDz9GaTpJIeLXYTWdVaEsv9X5QTBJg2q5Ho/ETvi2I5qVPqg18HrJdiWc/apyzNMF5H9KV/AwCFxHjkiKiaBYW4eB887p1Rz588l7xxcET0Tui/1PFvfinkuSc5H2dMVKfiO2n6LuQc6EPU6R3snQvKggFvJRfYALAgHiPxEJLRXEXXv8PlwcApRLI8W8lBcgELmO3ZwnV+67FPjWA5ENYIe2kiMxHkGH0WzeB3bxxHlHejpHmaSXEA05mMH1na/Riww6PV0UyZwF7ye3OZSe0d09VExnyCaKko5r0vYRqJwRQlYG/1aqqbB2xhPPV8aMt6pJDC7redhQC4/u4y8KNovaDTF3FKCIXVl05kqHXCff+sg/r761a0Vkf6Xh4RJhgD00Z2Ik0Eb+m/Hvf5CAPSBgiMkgjcWzYxAEx7YoG1iMsov8/rfHOZKRAvz8LB8xwEVyr/3qkwFXVs84oXJo8QW6EIaknLJ5lTe8epxEcosRsy33YmrsunD4sA5vt0tsDdX8Irl34lKolOwk7Horg2LgKd47iKNEMsX9zl0DQNLbUvpsUGldPGK3xWwlZHiZqJ/EogVd6N15n3JwC4gH79ZOo2RZsDyqrCqOGr3EWZpGb1oFrLo5X7fKbAj8m6OmZcDexr4JUj0f9Hm3uBTtjBJeX1zdYSuCs3f7VVABbMqdw2BTKEcXHkv8jtTbAM9zWX1Cs7SLKfr+lp97LzMeDnoyKZFjoLrzdUfFlRqdrsds9eX93KDmXm28cCbWkAjiA0X7umZOo6hvqgxsg6srTqWJgrRKA8epw7Xb9IxtZGxNhf+VhV+pNHX6HmG7cE+EVjxP3R+9Tj+lUqD3CVEACMc5NW6v05Oom7FeFv2TR+mBDmhrIs4Dx5a7PbVEdpaR6zj1allZSIMEXSHo1AQ39KpH7J+kiJ1MDnJi/OjrzoAPmnAS/qtyDLb9ts/YmlkaxC+K8YFzLrCD9Q4ekA22dDmlGML7iAKr5UGsqcd9suMABt9CdDc+MEBK892EP0JHUAxC00NKC8mUbDREkjBFThs21N0uJvLDNHP8Sz26FHfo0rf5ENmmlgyJcbev3FOXv/JAa4okPG17tY8SUIIgeGbgAUHsuS1NjNKk6OKp4oaE+nyCGe33odfSzeO+gcnlk9BkYFU/6xhFW+QIk8D6vbiyCGJ/7puBz/VbxQgjQ7dAEWAAZ9F/G6xExbEtZypH/Vo4onvj0aW3IXzSPukJ+nLOkEvGaVm3ztvPxkfU0D0Qx3sQSrAMCdNWl51vseSI8vFnYA077qKzBEySYf3kJ5lYWhyaei54t3JmdFN082VObuoNA9t2rnne2HPS5QmxRup0suf7bKGZmFWQ/P538w7DRHPgAGH3FCZc2+K4QmCyFl40EvqT4V7BlW3cr+D8PaWLVtX4yP5EwRfZf/0vUfLI/ERtZmfwnDt/X4sKTGilwNo3APAI8d8bd3UTN+e4gccMa1WFp5orcOtEhg/J5Z+xMuHHdwCvQAqWdCrlqlHgtLSDi6Jb/KM6yapUVQ3/miWbZyWcEAnZZBWgDIEF2icTX+SKknebGjVS2r5AWHa38is4M3ABjF4NZV0/zBs8Az9XNT5yURlgqjhTUlr1fAUiYvrfcP3ABU3lAbM6lpYdGHkJh5MRnJ+04buAHaLJb1ZjENaVeVKfI7ncvx+ocuxl69w71f5BaG4e6Gc4kfTTErsNN0H8bWAPN485koyhFLPeVYVWxiQBXYKN5nS4SjIizGy6aN6gbWOdRMSzM2M5Kw0ofE+PITWI3OSc0Tyql5GfOJvgqsm58Aj/sydESZ4qSJ1S1g4mzQ+L8cUSGfzkUOWGJmHX8Q6Rm4ZYy87cs/D3u++uRa8rOwU4QukQ7FGVNtcXNpidEKBADyQ1gEcoGcjNjAsuuBb+6ayzQDv5CYN/YgrI2mjYWYYEx7Hc6jRw3+l4TWz8YSYa9x87eZV1yWMfFBhF2rLXG1AHKd16m+hZbtPPAbJPFjPcOY0xtNRmav0epJoVwp+apaoB0C54xrVlH6LULe287b9MQCE2a/B6RhCQJ/c7CfQjQAxJxVIReYlOms3kSv+rdgVM4JdHJDbAtWP7sTwIIYGDcKGDvV48I/gfJOaQSa1zOKRtY1PJA6Nv5lZoZnt9GXUgAU/mr2qXgBBi04/EwuJjODdumXh+0ZM1kUlLig2jswFwRGV6i34Ikvvq9dOs3M6YvF9NdVOUMeUTXV9+BcwrcOAEL3+TnS4RcghaAGcq0w3X/2scVMGwVQ8P1UJvuke6mOGXLBzngo6+PlLf/koTz+CTTO0xIALptp6a66G3LoqfIAuuc6MXEBrrWVvzYXVPxH0TaCZGA9yW7qYa031Bc/5upE/wIY3fdaWEE1xqTE1n+My6+W50RG05mgb2ZrlLBDWwClO7T11ZLYBjYMw0obHGaIUpKASh+XaBC35zRyx3mTGMPG1aAbBoBn4nO8ZGOW5VomX1g9wRTbjodCUoICqe5PABROpRqa+7clonBeIlHUzi+ycW2pqbiWb/MEOrHke3wUpMM6xYOQDL/k+RaXYqQqMVUDIWtt2TVp3iRODOupEywAJRtbgCR0hNDG5s/doQjHPAMgFyW3NpSaLJDgw8oP8lBwRciXSZi/BUg/FQLJK5xrsGzTSFJecYFjOlwb7CWUIgCAMmX5qbZBeDORI2Oi+OaonE66odtWAqB+cd+NuESp9ezkt5z5N1kpj0dkhicmCQ/PbBKF8Uy7yHKURO0uy7oFAHpUR+RRW0r3txRw+XYgh713FWm4xvDoFxSlNIyGWcDBuyeAwHLPtLD59gNH4VR1J49sTF9QuTx11Kk69vX1a1IA0gt8FkFSRBRLHFWEXM8JkStu5fH2V3DSSV2HVa/oI3XBxUM3CGfWTDFa8xM8L/ZCANzXvRbbdfbDszLZRIL0dwAqkdGDYAIDPAPAaaHRuTZP2oGF2LuNy2jT91u994GdsMtGPHXkUjNtza0aUscCLkrx3i0ghnG9KBPEzZIdWf3gAAVnkmMRdlYSuHoAUCyNzLTKz2YHIy6RsrGNc2PozgKFWdA2JZauO4OA4sH3fK3q6w72O4Qiw3B1odO0BIZ/ky/ILQmwvwNr4gAAAABJRU5ErkJggg==")}
+
+/* 1g. Card subtle shadows */
+.discipline{box-shadow:0 2px 8px rgba(37,31,26,.06);position:relative;overflow:hidden}
+.discipline::before{content:"";position:absolute;top:0;left:0;width:100%;height:3px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .4s ease}
+.discipline:hover::before{transform:scaleX(1)}
+.distinction-card{box-shadow:0 2px 8px rgba(37,31,26,.04)}
+.step{transition:background .3s ease}
+.step:hover{background:rgba(245,241,234,.7)}
+.step{transition:background .3s ease,transform .3s ease}
+
+
+
+
+
+/* 1j. Founder quote decorative mark */
+.founder-quote{position:relative;padding-left:0}
+.founder-quote::before{content:"\201C";position:absolute;left:-6px;top:-70px;font-family:var(--serif);font-size:120px;color:var(--oxblood);opacity:.15;line-height:1;pointer-events:none}
+
+/* 2e. Hero progress bar */
+.hero-progress{position:absolute;bottom:0;left:0;width:100%;height:2px;z-index:7;background:rgba(255,255,255,.15)}
+.hero-progress-bar{height:100%;width:0;background:rgba(255,255,255,.6);transition:none}
+.hero-progress-bar.running{width:100%;transition:width 5.5s linear}
+
+/* 2f. Hero scroll cue */
+.scroll-cue{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);z-index:7;display:flex;flex-direction:column;align-items:center;gap:4px;opacity:.7;animation:scrollBounce 2s ease-in-out infinite;transition:opacity .5s ease;pointer-events:none}
+.scroll-cue.hidden{opacity:0}
+.scroll-cue svg{width:20px;height:20px;stroke:#fff;stroke-width:1.5;fill:none}
+@keyframes scrollBounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(6px)}}
+
+/* 2d. Hero text entrance */
+.hero-copy-inner .eyebrow,
+.hero-copy-inner h1,
+.hero-copy-inner p,
+.hero-copy-inner .btn{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.hero-slide.active .hero-copy-inner .eyebrow{opacity:1;transform:translateY(0);transition-delay:.15s}
+.hero-slide.active .hero-copy-inner h1{opacity:1;transform:translateY(0);transition-delay:.3s}
+.hero-slide.active .hero-copy-inner p{opacity:1;transform:translateY(0);transition-delay:.45s}
+.hero-slide.active .hero-copy-inner .btn{opacity:1;transform:translateY(0);transition-delay:.6s}
+.hero .eyebrow{color:rgba(255,255,255,.82)}
+
+/* 2c. Hero Ken Burns */
+@keyframes kenBurns{0%{transform:scale(1)}100%{transform:scale(1.08)}}
+.hero-slide.active .hero-image img{animation:kenBurns 8s ease-out forwards}
+.hero-slide:not(.active) .hero-image img{animation:none}
+
+/* 2g. Nav shrink on scroll */
+header{transition:height .35s ease,box-shadow .35s ease}
+.logo-wrap img{transition:width .35s ease}
+header.scrolled{height:58px;box-shadow:0 4px 20px rgba(0,0,0,.08)}
+header.scrolled .logo-wrap img{width:180px}
+
+/* 2h. Active nav indicator */
+nav a.active::after{transform:scaleX(1)}
+
+/* 2k. Back-to-top button */
+.back-to-top{position:fixed;right:24px;bottom:24px;z-index:40;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--oxblood);display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;transform:translateY(12px);transition:opacity .3s ease,transform .3s ease,background .25s ease;pointer-events:none}
+.back-to-top.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.back-to-top:hover{background:var(--oxblood);color:#fff;border-color:var(--oxblood)}
+.back-to-top svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}
+
+/* Phase 3: Mobile menu overlay */
+.mobile-overlay{position:fixed;inset:0;z-index:100;background:rgba(251,250,247,.97);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;visibility:hidden;transform:translateX(100%);transition:opacity .4s ease,visibility .4s ease,transform .4s ease}
+.mobile-overlay.open{opacity:1;visibility:visible;transform:translateX(0)}
+.mobile-overlay-close{position:absolute;top:22px;right:22px;background:none;border:0;font-size:28px;cursor:pointer;width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.mobile-overlay nav{display:flex!important;flex-direction:column;align-items:center;gap:0}
+.mobile-overlay nav a{font-family:var(--serif);font-size:32px;letter-spacing:.02em;text-transform:none;padding:14px 0;opacity:0;transform:translateX(30px);transition:opacity .35s ease,transform .35s ease}
+.mobile-overlay.open nav a{opacity:1;transform:translateX(0)}
+.mobile-overlay.open nav a:nth-child(1){transition-delay:.1s}
+.mobile-overlay.open nav a:nth-child(2){transition-delay:.18s}
+.mobile-overlay.open nav a:nth-child(3){transition-delay:.26s}
+.mobile-overlay.open nav a:nth-child(4){transition-delay:.34s}
+.mobile-overlay.open nav a:nth-child(5){transition-delay:.42s}
+.mobile-overlay nav .book{border:1px solid var(--ink);padding:12px 22px;margin-top:12px;font-family:var(--sans);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+
+/* Stagger reveal classes */
+.stagger-child{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.stagger-child.on{opacity:1;transform:none}
+
+@media(max-width:900px){
+  .scroll-cue{bottom:16px}
+  header.scrolled .logo-wrap img{width:160px}
+}
+@media(max-width:600px){
+  header.scrolled{height:64px}
+  header.scrolled .logo-wrap img{width:140px}
+  .back-to-top{right:16px;bottom:16px;width:38px;height:38px}
+  .mobile-overlay nav a{font-size:26px}
+}
+
+
+
+/* ===== WOW FACTOR ===== */
+
+/* Smooth page entrance - entire page fades in */
+body{animation:pageIn .8s ease both}
+@keyframes pageIn{from{opacity:0}to{opacity:1}}
+
+/* Hero: parallax-like depth on mouse move (CSS custom properties driven by JS) */
+.hero{--mx:0;--my:0}
+/* hero parallax removed — conflicts with heroZoomIn animation */
+
+/* Section dividers - decorative gold lines between sections */
+.intro,.founder,.disciplines,.distinction,.process,.cta,.contact{position:relative}
+.disciplines::after,.distinction::after,.process::after{content:"";position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:60px;height:1px;background:var(--gold)}
+
+/* Glowing accent on CTA section */
+.cta{position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;top:-50%;right:-20%;width:500px;height:500px;background:radial-gradient(circle,rgba(255,255,255,.06) 0%,transparent 70%);pointer-events:none}
+
+/* Cursor glow effect on hero */
+.hero::before{content:"";position:absolute;inset:0;z-index:2;background:radial-gradient(600px circle at var(--mx-px, 50%) var(--my-px, 50%),rgba(255,255,255,.04),transparent 60%);pointer-events:none}
+
+/* Image reveal effect on scroll - clip from bottom */
+
+
+
+/* Style gallery images - zoom + saturate on hover */
+.style-grid figure{overflow:hidden}
+.style-grid figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(0,0,0,.35));opacity:0;transition:opacity .4s ease;z-index:1}
+.style-grid figure:hover::after{opacity:1}
+.style-grid figure:hover img{transform:scale(1.06);filter:saturate(1.1)}
+.style-grid img{transition:transform .7s cubic-bezier(.4,0,.2,1),filter .5s ease}
+.style-grid figcaption{z-index:2;transform:translateY(8px);opacity:0;transition:transform .4s ease,opacity .4s ease}
+.style-grid figure:hover figcaption{transform:translateY(0);opacity:1}
+
+/* Magnetic buttons - slight scale on hover */
+.btn{transition:transform .3s ease,color .3s ease,border-color .3s ease,box-shadow .3s ease}
+.btn:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 6px 20px rgba(0,0,0,.1)}
+
+/* Distinction card number - animated on hover */
+.distinction-num{transition:transform .5s ease,opacity .5s ease}
+.distinction-card:hover .distinction-num{transform:scale(1.15);opacity:.2}
+
+/* Discipline number glow */
+.disc-num{transition:color .4s ease}
+.discipline:hover .disc-num{color:var(--oxblood)}
+
+/* Process step number pulse */
+.step span{display:block;transition:color .4s ease}
+.step:hover span{color:var(--oxblood)}
+
+/* Smooth reveal with scale */
+.reveal{opacity:0;transform:translateY(24px) scale(.98);transition:opacity .8s cubic-bezier(.4,0,.2,1),transform .8s cubic-bezier(.4,0,.2,1)}
+.reveal.on{opacity:1;transform:none}
+
+/* Contact form inputs - lift on focus */
+input:focus,select:focus,textarea:focus{transform:translateY(-1px);transition:transform .3s ease,border-color .3s ease;border-bottom-color:var(--oxblood)!important}
+
+/* Footer links glow on hover */
+footer a{transition:color .3s ease}
+footer a:hover{color:#fff}
+
+/* Smooth scrollbar (webkit) */
+::-webkit-scrollbar{width:8px}
+::-webkit-scrollbar-track{background:var(--paper)}
+::-webkit-scrollbar-thumb{background:var(--stone);border-radius:4px}
+::-webkit-scrollbar-thumb:hover{background:var(--muted)}
+
+/* About link arrow animation */
+.about-link{transition:padding-left .3s ease,opacity .25s ease}
+.about-link:hover{padding-left:6px;opacity:1}
+
+/* Enquire button in nav - fill effect */
+nav .book{position:relative;overflow:hidden;transition:background .3s ease,color .3s ease}
+nav .book::after{content:"";position:absolute;inset:0;background:var(--ink);transform:scaleY(0);transform-origin:bottom;transition:transform .3s ease;z-index:-1}
+nav .book:hover::after{transform:scaleY(1)}
+nav .book:hover{color:#fff;border-color:var(--ink)}
+
+
+
+/* ===== DRAMATIC V2 OVERHAUL ===== */
+
+/* --- HERO: cinematic entrance --- */
+@keyframes heroZoomIn{0%{transform:scale(1.2);filter:brightness(.4) saturate(.5)}100%{transform:scale(1.08);filter:brightness(.76) saturate(.96) contrast(1.03)}}
+.hero-slide.active .hero-image img{animation:heroZoomIn 2.5s cubic-bezier(.25,.1,.25,1) forwards}
+
+/* Hero text: dramatic stagger with bigger movement */
+.hero-copy-inner .eyebrow,
+.hero-copy-inner h1,
+.hero-copy-inner p,
+.hero-copy-inner div{opacity:0!important;transform:translateY(50px)!important;transition:opacity .9s cubic-bezier(.25,.1,.25,1),transform .9s cubic-bezier(.25,.1,.25,1)!important}
+.hero-slide.active .hero-copy-inner .eyebrow{opacity:1!important;transform:translateY(0)!important;transition-delay:.4s!important}
+.hero-slide.active .hero-copy-inner h1{opacity:1!important;transform:translateY(0)!important;transition-delay:.7s!important}
+.hero-slide.active .hero-copy-inner p{opacity:1!important;transform:translateY(0)!important;transition-delay:1s!important}
+.hero-slide.active .hero-copy-inner div{opacity:1!important;transform:translateY(0)!important;transition-delay:1.3s!important}
+
+/* Hero h1: much larger, bolder presence */
+.hero h1{font-size:clamp(40px,7vw,100px)!important;line-height:.88!important;letter-spacing:-.04em}
+
+/* --- SECTION REVEALS: dramatic scale + fade --- */
+.reveal{opacity:0!important;transform:translateY(60px) scale(.92)!important;transition:opacity 1s cubic-bezier(.25,.1,.25,1),transform 1s cubic-bezier(.25,.1,.25,1)!important}
+.reveal.on{opacity:1!important;transform:none!important}
+
+/* Stagger children: bigger entrance */
+.stagger-child{opacity:0!important;transform:translateY(50px) scale(.94)!important;transition:opacity .8s cubic-bezier(.25,.1,.25,1),transform .8s cubic-bezier(.25,.1,.25,1)!important}
+.stagger-child.on{opacity:1!important;transform:none!important}
+
+/* --- SECTION HEADINGS: oversized serif with color accent --- */
+.section-head h2,.intro-copy h2,.founder-copy h2,.contact h2{font-size:clamp(48px,5.5vw,72px)!important;line-height:.92!important;letter-spacing:-.04em!important}
+
+/* Color accent on first word via JS-added span */
+.accent-word{color:var(--oxblood);font-style:italic}
+
+/* --- CARDS: bold hover with color shift --- */
+.discipline{border:1px solid var(--line);transition:transform .5s cubic-bezier(.25,.1,.25,1),box-shadow .5s ease,border-color .5s ease!important}
+.discipline:hover{transform:translateY(-10px)!important;box-shadow:0 24px 60px rgba(37,31,26,.18)!important;border-color:var(--gold)!important}
+.discipline::before{height:4px!important;background:var(--gold)!important}
+.discipline:hover::before{transform:scaleX(1)!important}
+
+.distinction-card{transition:transform .5s cubic-bezier(.25,.1,.25,1),box-shadow .5s ease,border-color .5s ease!important}
+.distinction-card:hover{transform:translateY(-10px)!important;box-shadow:0 24px 60px rgba(37,31,26,.18)!important;border-color:var(--oxblood)!important}
+
+/* --- STATS: huge numbers --- */
+.stat b{font-size:52px!important;color:var(--oxblood)!important;line-height:1!important;display:block!important;margin-bottom:6px}
+.stat{padding-top:20px}
+.stat span{font-size:12px!important;letter-spacing:.14em!important}
+
+/* --- INTRO IMAGE: dramatic shadow + slight rotation --- */
+.intro-media img{box-shadow:0 30px 80px rgba(37,31,26,.2)!important;border-radius:4px;transition:transform .8s cubic-bezier(.25,.1,.25,1),box-shadow .6s ease!important}
+.intro-media img:hover{transform:scale(1.02) rotate(-.5deg)!important;box-shadow:0 40px 100px rgba(37,31,26,.25)!important}
+
+/* --- FOUNDER: quote much larger --- */
+.founder-quote{font-size:28px!important;line-height:1.45!important;padding:32px 0 0!important;margin:36px 0!important;border-top:1px solid var(--oxblood)!important;max-width:600px}
+.founder-quote::before{font-size:120px!important;opacity:.15!important;left:-6px!important;top:-70px!important}
+
+/* --- CTA SECTION: pulsing glow --- */
+@keyframes ctaPulse{0%,100%{box-shadow:inset 0 0 60px rgba(0,0,0,.15)}50%{box-shadow:inset 0 0 90px rgba(0,0,0,.05)}}
+.cta{animation:ctaPulse 4s ease-in-out infinite}
+.cta h2{font-size:clamp(52px,6vw,78px)!important;line-height:.92!important}
+
+/* --- BUTTONS: bold fill with scale --- */
+.btn{font-size:11px!important;letter-spacing:.2em!important;min-height:52px!important;padding:0 28px!important}
+.btn:hover{transform:translateY(-3px) scale(1.04)!important;box-shadow:0 8px 28px rgba(0,0,0,.14)!important}
+
+/* --- PROCESS STEPS: big numbers + hover color --- */
+.step span{font-size:32px!important;color:var(--gold)!important}
+.step h3{font-size:30px!important}
+.step{transition:transform .4s ease,background .4s ease,box-shadow .4s ease!important}
+.step:hover{transform:translateY(-6px)!important;background:rgba(245,241,234,.8)!important;box-shadow:0 12px 32px rgba(37,31,26,.08)!important}
+
+/* --- PORTFOLIO GALLERY: dramatic hover --- */
+.style-grid figure{border-radius:3px}
+.style-grid img{transition:transform .8s cubic-bezier(.25,.1,.25,1),filter .6s ease!important}
+.style-grid figure:hover img{transform:scale(1.08)!important;filter:saturate(1.15) brightness(1.05)!important}
+.style-grid figure::after{background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.5))!important}
+.style-grid figcaption{font-size:10px!important;letter-spacing:.18em!important;padding:11px 16px!important;backdrop-filter:blur(6px);background:rgba(18,18,17,.55)!important}
+
+/* --- SCROLLBAR: oxblood accent --- */
+::-webkit-scrollbar-thumb{background:var(--oxblood)!important;border-radius:4px}
+
+/* --- PROGRESS BAR: thicker, oxblood --- */
+.hero-progress{height:3px!important}
+.hero-progress-bar{background:var(--oxblood)!important}
+
+/* --- BACK TO TOP: larger, bolder --- */
+.back-to-top{width:50px!important;height:50px!important;border:2px solid var(--oxblood)!important;box-shadow:0 4px 16px rgba(123,46,34,.2)}
+.back-to-top:hover{transform:translateY(-4px) scale(1.1)!important;box-shadow:0 8px 24px rgba(123,46,34,.3)!important}
+
+/* --- GOLD SECTION DIVIDERS: wider --- */
+.disciplines::after,.distinction::after,.process::after{width:120px!important;height:2px!important;background:var(--gold)!important}
+
+/* --- FOOTER: more contrast --- */
+footer{background:#0a0a09!important}
+footer a:hover{color:var(--gold)!important}
+
+/* --- CONTACT FORM: dramatic focus --- */
+input:focus,select:focus,textarea:focus{border-bottom-width:2px!important;border-bottom-color:var(--oxblood)!important;transform:translateY(-2px)!important;box-shadow:0 4px 12px rgba(123,46,34,.08)!important}
+
+/* --- EYEBROW: slightly larger for visibility --- */
+.eyebrow{font-size:11px!important;letter-spacing:.3em!important}
+
+/* --- NAV: bolder book button --- */
+nav .book{border-width:2px!important;font-weight:600!important}
+
+
+
+/* ===== MEGA MOTION & PARALLAX ===== */
+
+/* --- Parallax layers: sections move at different speeds --- */
+.hero{z-index:1}
+/* will-change removed — applied only during animation via JS */
+
+/* --- Horizontal slide-in reveals (alternate left/right) --- */
+@keyframes slideFromLeft{from{opacity:0;transform:translateX(-100px) scale(.9)}to{opacity:1;transform:none}}
+@keyframes slideFromRight{from{opacity:0;transform:translateX(100px) scale(.9)}to{opacity:1;transform:none}}
+.slide-left{opacity:0;transform:translateX(-100px) scale(.9)}
+.slide-left.on{animation:slideFromLeft 1s cubic-bezier(.25,.1,.25,1) forwards}
+.slide-right{opacity:0;transform:translateX(100px) scale(.9)}
+.slide-right.on{animation:slideFromRight 1s cubic-bezier(.25,.1,.25,1) forwards}
+
+/* --- Rotating text on scroll --- */
+@keyframes spinSlow{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.scroll-badge{position:absolute;right:40px;top:-40px;width:90px;height:90px;animation:spinSlow 12s linear infinite;z-index:5;pointer-events:none}
+.scroll-badge text{font-size:9px;letter-spacing:.2em;text-transform:uppercase;fill:var(--oxblood);font-weight:600}
+
+/* --- Floating elements on sections --- */
+@keyframes float1{0%,100%{transform:translateY(0) rotate(0deg)}25%{transform:translateY(-15px) rotate(2deg)}50%{transform:translateY(-8px) rotate(-1deg)}75%{transform:translateY(-20px) rotate(1.5deg)}}
+@keyframes float2{0%,100%{transform:translateY(0) rotate(0deg)}33%{transform:translateY(-18px) rotate(-2deg)}66%{transform:translateY(-10px) rotate(1deg)}}
+.discipline .disc-num{animation:float1 6s ease-in-out infinite}
+.distinction-num{animation:float2 7s ease-in-out infinite}
+
+/* --- Section background parallax shift --- */
+/* background-attachment:fixed removed — no bg-image, broken on iOS */
+/* cta background-attachment:fixed removed */
+
+/* --- Image tilt on hover (3D) --- */
+.intro-media,.style-grid figure{perspective:800px}
+.intro-media img{transition:transform .6s cubic-bezier(.25,.1,.25,1)!important}
+
+/* --- Hero dots: pulse animation on active --- */
+@keyframes dotPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.4)}50%{box-shadow:0 0 0 6px rgba(255,255,255,0)}}
+.hero-dot.active{animation:dotPulse 2s ease-in-out infinite;height:3px}
+
+/* --- Section entrance: clip reveal from sides --- */
+@keyframes clipFromLeft{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes clipFromRight{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0 0 0 0)}}
+@keyframes clipFromBottom{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+
+.clip-left{clip-path:inset(0 100% 0 0)}
+.clip-left.on{animation:clipFromLeft 1.2s cubic-bezier(.25,.1,.25,1) forwards}
+.clip-right{clip-path:inset(0 0 0 100%)}
+.clip-right.on{animation:clipFromRight 1.2s cubic-bezier(.25,.1,.25,1) forwards}
+.clip-bottom{clip-path:inset(100% 0 0 0)}
+.clip-bottom.on{animation:clipFromBottom 1.2s cubic-bezier(.25,.1,.25,1) forwards}
+
+/* --- Magnetic pull effect on cards --- */
+.discipline,.distinction-card{transition:transform .4s cubic-bezier(.25,.1,.25,1),box-shadow .4s ease,border-color .4s ease!important}
+
+/* --- Marquee text at top of CTA --- */
+@keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.marquee-wrap{overflow:hidden;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.15);margin-bottom:40px}
+.marquee-track{display:flex;gap:60px;white-space:nowrap;animation:marquee 20s linear infinite;width:max-content}
+.marquee-track span{font-family:var(--serif);font-size:18px;color:rgba(255,255,255,.5);letter-spacing:.06em;font-style:italic}
+
+/* --- Mouse trail cursor dot on hero --- */
+.cursor-dot{position:fixed;width:16px;height:16px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);pointer-events:none;z-index:99;transition:transform .15s ease,opacity .3s ease;mix-blend-mode:difference;opacity:0}
+.cursor-dot.visible{opacity:1}
+
+/* --- Parallax image zoom on scroll --- */
+.parallax-img{overflow:hidden}
+.parallax-img img{transition:transform .1s linear!important;will-change:transform}
+
+/* --- Text reveal: words fade in one by one --- */
+.word-reveal span{opacity:0;transform:translateY(14px);display:inline-block;margin-right:.28em;transition:opacity .5s ease,transform .5s ease}
+.word-reveal.on span{opacity:1;transform:none}
+
+/* --- Breathing glow on gold accents --- */
+@keyframes breatheGold{0%,100%{text-shadow:0 0 0 transparent}50%{text-shadow:0 0 20px rgba(181,150,104,.3)}}
+.disc-num{animation:float1 6s ease-in-out infinite,breatheGold 3s ease-in-out infinite!important}
+
+/* --- Smooth color transition on scroll for nav --- */
+header.scrolled{background:rgba(251,250,247,.98)!important;border-bottom-color:var(--gold)!important}
+
+
+
+/* ===== SPACING & LAYOUT REFINEMENT ===== */
+
+/* Generous section padding — luxury = breathing room */
+.intro{padding:130px 0!important}
+.founder{padding:130px 0!important}
+.disciplines{padding:130px 0!important}
+.distinction{padding:130px 0!important}
+.styles{padding:130px 0!important}
+.process{padding:130px 0!important}
+.cta{padding:110px 0!important}
+.contact{padding:130px 0!important}
+
+/* Section heads: more space below */
+.section-head{margin-bottom:60px!important}
+.distinction .section-head{margin-bottom:65px!important}
+
+/* Founder section: refined layout */
+.founder-grid{gap:100px!important}
+.founder-copy p{margin-bottom:20px!important;line-height:1.75!important}
+
+/* Founder quote: standalone visual moment */
+.founder-quote{
+  font-size:26px!important;
+  line-height:1.5!important;
+  padding:40px 0 0!important;
+  margin:44px 0 36px!important;
+  border-top:1px solid rgba(123,46,34,.25)!important;
+  border-left:none!important;
+  max-width:580px!important;
+  font-style:italic!important;
+  color:var(--ink)!important;
+  position:relative!important;
+}
+.founder-quote::before{
+  content:"\201C"!important;
+  position:absolute!important;
+  left:0!important;
+  top:-48px!important;
+  font-family:var(--serif)!important;
+  font-size:96px!important;
+  color:var(--oxblood)!important;
+  opacity:.18!important;
+  line-height:1!important;
+  font-style:normal!important;
+  pointer-events:none!important;
+}
+
+/* Intro grid: more balanced gap */
+.intro-grid{gap:100px!important}
+
+/* Stats: more breathing room */
+.intro-stats{margin-top:44px!important;gap:16px!important}
+
+/* Discipline grid: wider gap */
+.discipline-grid{gap:28px!important}
+
+/* Distinction grid: wider gap */
+.distinction-grid{gap:28px!important}
+
+/* Process grid: internal padding */
+.step{padding:36px 30px 30px 30px!important}
+
+.step h3{margin:24px 0 12px!important}
+.step p{line-height:1.7!important}
+
+/* CTA: refined spacing */
+.cta-grid{gap:100px!important}
+.cta p{line-height:1.75!important;margin:16px 0 8px!important}
+
+/* Contact grid: generous gap */
+.contact-grid{gap:100px!important}
+.contact-details p{line-height:1.75!important}
+.contact-details a{margin:10px 0!important}
+
+/* Form: better spacing */
+form{gap:26px!important}
+label{margin-bottom:0!important}
+input,select,textarea{padding:15px 2px!important;margin-top:9px!important}
+
+/* Footer: more breathing room */
+footer{padding:56px 0 26px!important}
+.foot{gap:60px!important}
+
+/* Body copy: slightly more line height for elegance */
+body{line-height:1.72!important}
+
+/* Paragraphs in general: comfortable reading */
+p{line-height:1.72}
+
+/* Gallery style-note: better spacing */
+.style-note{padding:36px 0 8px!important;gap:50px!important}
+
+
+/* Focus states for keyboard navigation */
+a:focus-visible,.btn:focus-visible,.tab:focus-visible{outline:2px solid var(--oxblood);outline-offset:3px;border-radius:2px}
+nav .book:focus-visible{outline-color:var(--oxblood)}
+.styles .project-link{color:#caae87;border-color:#caae87;margin-top:20px}.card-link{margin-top:18px}.card-link::after{content:"";position:absolute;inset:0}
+
+/* ===== FIT EACH SECTION TO ONE SCREEN ===== */
+:root{--sec-pad:clamp(36px,6vh,64px);--fit:calc(100vh - 58px - 2 * var(--sec-pad))}
+.intro,.founder,.disciplines,.distinction,.styles,.process,.contact{padding:var(--sec-pad) 0!important}
+.cta{padding:clamp(36px,6vh,64px) 0!important}
+.section-head,.distinction .section-head{margin-bottom:clamp(20px,3.5vh,34px)!important}
+.section-head h2,.intro-copy h2,.founder-copy h2,.contact h2{font-size:clamp(34px,min(4.2vw,6.2vh),60px)!important}
+.section-head p{font-size:14px}
+.intro-grid,.founder-grid,.contact-grid{gap:clamp(40px,6vw,90px)!important}
+.intro-copy h2{margin-bottom:16px!important}.intro-stats{margin-top:20px!important}.stat{padding-top:12px}.stat b{font-size:clamp(30px,5vh,46px)!important}
+.intro-media img{aspect-ratio:auto;height:min(560px,var(--fit));object-fit:cover}
+.founder-photo img{aspect-ratio:auto;height:min(640px,var(--fit))}
+.founder-copy h2{margin-bottom:16px!important}.founder-copy p{margin-bottom:12px!important;line-height:1.65!important}
+.founder-quote{font-size:clamp(18px,2.6vh,23px)!important;padding:22px 0 0!important;margin:26px 0 18px!important}
+.discipline{min-height:0;padding:clamp(24px,4vh,38px)}.discipline h3{font-size:30px;margin:0 0 6px}.discipline ul{margin:14px 0 0}
+.distinction-card{min-height:0;padding:clamp(22px,3.6vh,34px) 32px}.distinction-icon{width:44px;height:44px;margin-bottom:14px}.distinction-icon svg{width:22px;height:22px}.distinction-card h3{font-size:clamp(24px,3.4vh,30px);margin-bottom:10px}.distinction-card p{font-size:14px;line-height:1.6;margin-bottom:12px}.distinction-card ul{font-size:13.5px;line-height:1.5}.distinction-card li{margin:4px 0}.tenancy-note{margin-top:10px!important;padding-top:10px}
+.styles-tabs{margin-bottom:clamp(14px,2.4vh,22px)}
+.style-grid .big{min-height:0;height:clamp(300px,44vh,520px)}.style-grid figure{min-height:0}.style-note{padding:clamp(14px,2.4vh,24px) 0 0!important}.style-note h3{font-size:32px}.style-note p{font-size:14px}.styles .project-link{margin-top:10px}
+.step{padding:clamp(20px,3.6vh,32px) 26px!important}.step h3{margin:14px 0 8px!important}
+form{gap:clamp(12px,2vh,22px)!important}textarea{min-height:80px}
+@media(max-width:900px){.intro-media img,.founder-photo img{height:auto;aspect-ratio:4/3}.style-grid .big{height:auto;min-height:420px}}
+.distinction-intro{font-size:14px}.distinction-card h3{margin-bottom:8px}.distinction-kicker{margin-bottom:6px}.distinction-card p{margin-bottom:10px}
+.hero{min-height:0!important;height:clamp(520px,calc(100vh - 86px),900px)}
+@media(max-width:900px){.hero{height:auto;min-height:720px!important}}
+.founder-quote{margin-top:46px!important}.founder-quote::before{font-size:72px!important;top:-40px!important}
+.scroll-badge{right:-108px;top:-16px}@media(max-width:1520px){.scroll-badge{display:none}}
+.step h3{margin-top:0!important}
+
+/* ===== ENQUIRY SECTION REDESIGN ===== */
+.contact-grid{grid-template-columns:.85fr 1.15fr!important;align-items:center;gap:clamp(40px,6vw,96px)!important}
+.contact h2{margin:0 0 18px!important}
+.contact-lede{max-width:440px;margin:0 0 28px;color:var(--muted)}
+.contact-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);max-width:440px}
+.contact-list li{display:flex;align-items:center;gap:18px;padding:clamp(12px,2vh,18px) 0;border-bottom:1px solid var(--line)}
+.ci{flex:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--oxblood);background:var(--paper);transition:background .3s,color .3s,border-color .3s}
+.ci svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.contact-list li:hover .ci{background:var(--oxblood);color:#fff;border-color:var(--oxblood)}
+.contact-list small{display:block;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.contact-list a,.contact-list span:not(.ci){display:inline!important;margin:0!important;font-family:var(--serif);font-size:20px;letter-spacing:-.01em;color:var(--ink)}
+.contact-list a:hover{color:var(--oxblood)}
+.contact-details .contact-list a::after{bottom:-2px}
+.contact-form{background:#fff;border:1px solid var(--line);padding:clamp(26px,4vh,40px) clamp(24px,3vw,40px);box-shadow:0 24px 60px rgba(37,31,26,.08);gap:18px 20px!important;align-items:start;position:relative}
+.contact-form::before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:var(--oxblood)}
+.contact-form h3{grid-column:1/-1;font-size:28px;margin:0 0 4px}
+.contact-form label{display:flex;flex-direction:column;gap:8px;font-size:10px;font-weight:600;letter-spacing:.16em;color:var(--muted-dark)}
+.contact-form label::after{display:none}
+.contact-form input,.contact-form select,.contact-form textarea{margin:0!important;height:50px;padding:0 16px!important;border:1px solid var(--line)!important;border-radius:2px;background:var(--paper);font:400 14px/1.4 var(--sans);letter-spacing:0;text-transform:none;color:var(--ink);transition:border-color .25s,box-shadow .25s,background .25s}
+.contact-form textarea{height:auto;min-height:110px;padding:14px 16px!important;resize:vertical}
+.contact-form select{appearance:none;-webkit-appearance:none;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%237b2e22' stroke-width='1.5'%3E%3Cpath d='m1 1.5 5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:40px!important}
+.contact-form ::placeholder{color:#a39c94}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{transform:none!important;background:#fff;border-color:var(--oxblood)!important;border-bottom-width:1px!important;box-shadow:0 0 0 3px rgba(123,46,34,.1)!important}
+.form-foot{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:4px}
+.form-foot .btn{margin:0;justify-self:auto}
+#formMessage{margin:0;font-size:11px;line-height:1.5;color:var(--muted);flex:1;min-width:200px}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr!important}.contact-list,.contact-lede{max-width:none}}
+@media(max-width:600px){.contact-form{grid-template-columns:1fr}.contact-list a,.contact-list span:not(.ci){font-size:17px}}
+
+/* ===== MERGED CTA + ENQUIRY ===== */
+.contact{background:var(--oxblood);color:#fff;overflow:hidden}
+.contact::before{opacity:.04!important}
+.contact .marquee-wrap{margin-bottom:clamp(24px,4.5vh,44px);margin-top:calc(-1 * var(--sec-pad) + 8px)}
+.contact h2{color:#fff}.contact .accent-word{color:#ead7ce}
+.contact-lede{color:#f0ddd7!important}
+.contact-list{border-top-color:rgba(255,255,255,.22)}.contact-list li{border-bottom-color:rgba(255,255,255,.22)}
+.ci{background:transparent;border-color:rgba(255,255,255,.4);color:#fff}
+.contact-list li:hover .ci{background:#fff;color:var(--oxblood);border-color:#fff}
+.contact-list small{color:#ead7ce}
+.contact-list a,.contact-list span:not(.ci){color:#fff}.contact-list a:hover{color:#ead7ce}
+.contact-details .contact-list a::after{background:#ead7ce}
+.contact-form{box-shadow:0 30px 80px rgba(30,8,4,.35);color:var(--ink)}
+.contact-form::before{background:var(--gold)}
+.contact-grid{align-items:start!important}.contact h2{margin-top:-6px!important}
+
+/* no intro paragraph opposite section titles */
+.section-head>p{display:none!important}.section-head{display:block!important}
+/* no small kicker labels or "Concept project NN" tags anywhere */
+.eyebrow,.hero-style,.cs-title small,.pf-kind{display:none!important}
+/* Enquire button stays legible when its section is active */
+header .book.active{background:var(--ink)!important;color:#fff!important}
+header .book.active:after{display:none!important}
+/* ===== anchor jumps land below the fixed header ===== */
+html{scroll-padding-top:72px}
+/* ===== hero: keep copy clear of the carousel dashes ===== */
+.hero .hero-copy{top:auto!important;bottom:96px!important;transform:none!important;max-height:calc(100% - 190px);display:flex!important;flex-direction:column;justify-content:flex-end}
+.hero h1{font-size:clamp(44px,4.6vw,76px)!important;line-height:.95!important;margin:12px 0 18px!important;text-wrap:balance}
+.hero p{margin:0 0 22px!important;color:#fff!important;font-weight:500;text-shadow:0 1px 3px rgba(0,0,0,.55),0 2px 22px rgba(0,0,0,.35)!important}
+.hero-slide .hero-image:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.25) 45%,rgba(0,0,0,0) 70%);pointer-events:none}
+.hero-controls{bottom:40px!important}
+@media(max-width:900px){.hero .hero-copy{bottom:84px!important;max-height:none}.hero h1{font-size:clamp(34px,9vw,48px)!important}.hero-controls{bottom:32px!important}}
+/* ===== motion: sketch <-> final on every project card ===== */
+.pf-media .pf-final-reveal{z-index:1;clip-path:inset(0 100% 0 0);animation:pfFinalReveal 9s cubic-bezier(.65,0,.35,1) infinite}
+.pf-media .pf-num{z-index:2}
+@keyframes pfFinalReveal{0%,40%{clip-path:inset(0 100% 0 0)}55%,85%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 0 0 100%)}}
+.pf-journey li{opacity:0;transform:translateY(14px);transition:opacity .7s,transform .7s}
+.pf-project.revealed .pf-journey li,.pf-project.is-visible .pf-journey li,.pf-project.visible .pf-journey li,.pf-project.in .pf-journey li,.pf-project.on .pf-journey li{opacity:1;transform:none}
+.pf-journey li:nth-child(2){transition-delay:.12s}.pf-journey li:nth-child(3){transition-delay:.24s}.pf-journey li:nth-child(4){transition-delay:.36s}
+.intro-journey li{animation:floatIn 1s cubic-bezier(.25,.1,.25,1) both}
+.intro-journey li:nth-child(2){animation-delay:.15s}.intro-journey li:nth-child(3){animation-delay:.3s}.intro-journey li:nth-child(4){animation-delay:.45s}
+@keyframes floatIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.pf-media .pf-final-reveal{animation:none}.pf-journey li{opacity:1;transform:none}.intro-journey li{animation:none}}
+/* ===== RESIDENTIAL PORTFOLIO (replaces style library) ===== */
+.portfolio .section-head{margin-bottom:clamp(30px,5vh,56px)!important}
+.pf-project{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(26px,4vw,64px);align-items:center;padding:clamp(26px,4vh,44px) 0;border-top:1px solid rgba(255,255,255,.12)}
+.pf-project.flip .pf-media{order:2}
+.pf-media{position:relative;display:block;overflow:hidden;aspect-ratio:16/10;background:#2a2a29}
+.pf-media img{position:absolute;inset:0;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.25,.1,.25,1),filter .6s}
+.pf-media:hover img{transform:scale(1.06);filter:saturate(1.1)}
+.pf-num{position:absolute;left:20px;bottom:6px;font-family:var(--serif);font-size:clamp(64px,8vw,110px);line-height:1;color:rgba(255,255,255,.85);text-shadow:0 6px 30px rgba(0,0,0,.35)}
+.pf-kind{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#caae87}
+.pf-copy h3{font-size:clamp(36px,3.6vw,52px);margin:12px 0 4px;line-height:1}
+.pf-loc{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8f8b85;margin:0 0 14px}
+.pf-copy p{color:#bdb8b1}
+.pf-journey{list-style:none;margin:18px 0 6px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;counter-reset:j}
+.pf-journey li{position:relative;counter-increment:j}
+.pf-journey img{aspect-ratio:4/3;object-fit:cover;background:#f4eee2;border:1px solid rgba(255,255,255,.14)}
+.pf-journey span{display:block;margin-top:6px;font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;color:#8f8b85}
+.pf-journey span:before{content:counter(j) " · ";color:#caae87}
+.intro-journey{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;border-top:1px solid var(--line)}
+.intro-journey li{padding-top:16px}.intro-journey b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(28px,4vh,40px);color:var(--oxblood);line-height:1}
+.intro-journey span{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin:8px 0 4px}.intro-journey small{display:block;color:var(--muted);font-size:12.5px;line-height:1.5}
+@media(max-width:600px){.intro-journey{grid-template-columns:1fr 1fr}}
+.pf-note{margin:22px 0 0;font-size:12px;font-style:italic;color:#8f8b85}
+@media(max-width:900px){.pf-project{grid-template-columns:1fr}.pf-project.flip .pf-media{order:0}}
+.cs-modal{margin:0;background:var(--paper);color:var(--ink);font:400 15px/1.72 var(--sans);animation:pageIn .8s ease both}
+@keyframes pageIn{from{opacity:0}to{opacity:1}}
+.cs-modal img{width:100%;display:block}
+.cs-modal a{color:inherit;text-decoration:none}
+.cs-modal button{font:inherit}
+.cs-modal .shell{width:var(--shell);margin:auto}
+.cs-modal .eyebrow{display:block;font-size:11px;letter-spacing:.3em;text-transform:uppercase;font-weight:600;color:var(--oxblood)}
+.cs-modal h1,.cs-modal h2,.cs-modal h3,.cs-modal h4{font-family:var(--serif);font-weight:400;letter-spacing:-.035em;margin-top:0}
+.cs-modal .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border:1px solid var(--ink);font-size:11px;letter-spacing:.2em;text-transform:uppercase;transition:transform .3s ease,box-shadow .3s ease,color .3s,background .3s;background:transparent;cursor:pointer;position:relative;overflow:hidden;z-index:1}
+.cs-modal .btn::before{content:"";position:absolute;inset:0;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .4s cubic-bezier(.4,0,.2,1);z-index:-1}
+.cs-modal .btn:hover::before{transform:scaleX(1)}
+.cs-modal .btn:hover{color:#fff;transform:translateY(-3px);box-shadow:0 8px 28px rgba(0,0,0,.14)}
+.cs-modal .btn.dark{background:var(--ink);color:#fff}
+.cs-modal .btn.dark::before{background:#fff}
+.cs-modal .btn.dark:hover{color:var(--ink)}
+.cs-modal .cs-hero{position:relative;height:clamp(520px,calc(100vh - 86px),880px);overflow:hidden;background:#171512;color:#fff}
+.cs-modal .cs-hero-img{position:absolute;inset:0;height:100%;object-fit:cover;filter:brightness(.74);animation:heroZoom 2.6s cubic-bezier(.25,.1,.25,1) both}
+
+@keyframes heroZoom{from{transform:scale(1.14);filter:brightness(.4)}to{transform:scale(1.03);filter:brightness(.74)}}
+.cs-modal .cs-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,15,13,.66),rgba(18,15,13,.1) 70%)}
+.cs-modal .cs-hero-copy{position:absolute;left:0;right:0;bottom:12%;z-index:2}
+.cs-modal .cs-hero .eyebrow{color:rgba(255,255,255,.85)}
+.cs-modal .cs-hero h1{font-size:clamp(54px,8vw,118px);line-height:.88;margin:18px 0 18px;letter-spacing:-.045em}
+.cs-modal .cs-hero p{max-width:520px;font-size:18px;color:rgba(255,255,255,.9)}
+.cs-modal .cs-hero-tag{position:absolute;right:28px;bottom:26px;z-index:2;border:1px solid rgba(255,255,255,.5);padding:9px 13px;font-size:10px;letter-spacing:.18em;text-transform:uppercase}
+.cs-modal .journey{position:sticky;top:58px;z-index:40;background:rgba(251,250,247,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.cs-modal .journey-inner{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.cs-modal .journey-inner::-webkit-scrollbar{display:none}
+.cs-modal .journey a{flex:1;white-space:nowrap;padding:15px 12px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid transparent;transition:.3s}
+.cs-modal .journey a b{font-family:var(--serif);font-weight:400;font-size:15px;letter-spacing:0;color:var(--gold);margin-right:8px}
+.cs-modal .journey a.active,.cs-modal .journey a:hover{color:var(--ink);border-bottom-color:var(--oxblood)}
+.cs-modal .journey-progress{height:2px;background:transparent}
+.cs-modal .journey-progress i{display:block;height:100%;width:0;background:var(--oxblood)}
+.cs-modal .cs-intro{padding:clamp(60px,10vh,110px) 0}
+.cs-modal .cs-intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px)}
+.cs-modal .cs-intro h2{font-size:clamp(28px,3vw,40px);line-height:1.12;margin:14px 0 0}
+.cs-modal .cs-intro p{color:var(--muted-dark)}
+.cs-modal .cs-intro .eyebrow+p{margin-top:14px}
+.cs-modal .cs-context{border-top:1px solid var(--line);padding-top:16px;color:var(--muted)!important;font-size:14px}
+.cs-modal .facts{display:grid;grid-template-columns:repeat(6,1fr);margin:56px 0 0;border-top:1px solid var(--ink)}
+.cs-modal .facts div{padding:16px 14px 0 0}
+.cs-modal .facts dt{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.cs-modal .facts dd{margin:6px 0 0;font-family:var(--serif);font-size:21px;line-height:1.15}
+.cs-modal .concept-note{margin:26px 0 0;font-size:12px;color:var(--muted);font-style:italic}
+.cs-modal .cs-chapter{padding:clamp(70px,11vh,120px) 0;position:relative}
+.cs-modal .cs-chapter.alt{background:#f1ece4}
+.cs-modal .chapter-head{display:grid;grid-template-columns:auto 1fr 1fr;gap:clamp(22px,4vw,60px);align-items:end;margin-bottom:clamp(36px,6vh,60px)}
+.cs-modal .chapter-num{font-family:var(--serif);font-size:clamp(70px,9vw,128px);line-height:.8;color:var(--gold);opacity:.9}
+.cs-modal .chapter-num.light{color:#fff;opacity:.4;display:block;font-size:90px}
+.cs-modal .chapter-head h2{font-size:clamp(36px,4.4vw,62px);line-height:.95;margin:12px 0 0}
+.cs-modal .chapter-head p{color:var(--muted);margin:0;max-width:470px}
+.cs-modal .paper{margin:0;background:#fff;padding:14px;box-shadow:0 18px 50px rgba(37,31,26,.1);transform:rotate(-.6deg)}
+.cs-modal .paper:nth-child(2){transform:rotate(.8deg)}
+.cs-modal .paper img{aspect-ratio:16/9;object-fit:cover}
+.cs-modal .paper figcaption,.cs-modal .sheet figcaption{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding-top:12px}
+.cs-modal .sketch-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:34px;align-items:center}
+.cs-modal .ideas{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px}
+.cs-modal .idea{border-top:1px solid var(--line);padding-top:18px}
+.cs-modal .idea span{font-family:var(--serif);font-size:26px;color:var(--oxblood)}
+.cs-modal .idea h3{font-size:26px;margin:10px 0 8px}
+.cs-modal .idea p{color:var(--muted);margin:0;font-size:14px}
+.cs-modal .sheet{margin:0;background:#fbfaf7;border:1px solid var(--line);box-shadow:0 14px 40px rgba(37,31,26,.07)}
+.cs-modal .sheet figcaption{padding:0 16px 14px}
+.cs-modal .sheet figcaption em{color:var(--oxblood);font-style:normal}
+.cs-modal .drawing{width:100%;height:auto}
+.cs-modal .options{display:grid;grid-template-columns:1fr auto 1fr;gap:22px;align-items:center;margin-bottom:42px}
+.cs-modal .options .arrow{font-family:var(--serif);font-size:44px;color:var(--gold)}
+.cs-modal .sheet.chosen{outline:2px solid var(--oxblood);outline-offset:-2px}
+.cs-modal .dtabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.cs-modal .dtab{border:1px solid var(--line);background:var(--paper);padding:10px 14px;font-size:10px;letter-spacing:.15em;text-transform:uppercase;cursor:pointer;transition:.25s}
+.cs-modal .dtab.active,.cs-modal .dtab:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cs-modal .sheet.big{padding:6px}
+.cs-modal .dpanel{display:none}
+.cs-modal .dpanel.active{display:block;animation:fadeUp .5s ease}
+.cs-modal .dpanel img{max-height:78vh;object-fit:contain}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.cs-modal .materials{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,5vw,70px);margin-top:70px;align-items:start}
+.cs-modal .mat-img{margin:0}
+.cs-modal .mat-img img{aspect-ratio:16/10;object-fit:cover;box-shadow:0 24px 60px rgba(37,31,26,.14)}
+.cs-modal .mat-copy h3{font-size:36px;margin:12px 0 18px}
+.cs-modal .mat-copy h4{font:700 10px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:28px 0 10px}
+.cs-modal .swatches{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.cs-modal .swatches li{display:flex;align-items:center;gap:12px;font-size:13px}
+.cs-modal .swatches i{width:34px;height:34px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.cs-modal .refine{margin:0;padding-left:20px;color:var(--muted-dark);font-size:14px}
+.cs-modal .refine li{margin:8px 0}
+.cs-modal .room{padding:46px 0 58px;border-top:1px solid var(--line)}
+.cs-modal .room:first-of-type{border-top:0;padding-top:0}
+.cs-modal .room-head{display:flex;gap:28px;align-items:baseline;margin-bottom:26px}
+.cs-modal .room-num{font-family:var(--serif);font-size:30px;color:var(--gold)}
+.cs-modal .room-head h3{font-size:clamp(32px,3.4vw,48px);margin:0;line-height:1}
+.cs-modal .room-line{margin:6px 0 0;color:var(--oxblood);font-family:var(--serif);font-style:italic;font-size:20px}
+.cs-modal .room-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cs-modal .step-card{margin:0;position:relative;background:#fff;overflow:hidden}
+.cs-modal .step-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .7s cubic-bezier(.25,.1,.25,1)}
+.cs-modal .step-card.sheet img{object-fit:contain;background:#fbfaf7;padding:4px}
+.cs-modal .step-card:hover img{transform:scale(1.04)}
+.cs-modal .step-card:not(:last-child)::after{content:"→";position:absolute;right:-16px;top:50%;transform:translateY(-50%);z-index:3;font-family:var(--serif);color:var(--gold);font-size:22px}
+.cs-modal .step-tag{position:absolute;left:12px;top:12px;z-index:2;background:rgba(251,250,247,.92);padding:7px 10px;font-size:9px;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
+.cs-modal .room-body{display:grid;grid-template-columns:1.45fr 1fr;gap:clamp(26px,4vw,56px);margin-top:28px;align-items:center}
+.cs-modal .room-copy p{color:var(--muted-dark);font-size:16px;margin-top:0}
+.cs-modal .room-copy ul{padding-left:18px;color:var(--muted-dark)}
+.cs-modal .room-copy li{margin:7px 0}
+.cs-modal .compare{position:relative;overflow:hidden;aspect-ratio:16/9;background:#e9e2d6;--pos:100%;user-select:none}
+.cs-modal .compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cs-modal .cmp-after{clip-path:inset(0 0 0 var(--pos))}
+.cs-modal .compare::after{content:"";position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:#fff;box-shadow:0 0 12px rgba(0,0,0,.3);pointer-events:none}
+.cs-modal .compare input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cs-modal .cmp-l,.cs-modal .cmp-r{position:absolute;bottom:14px;padding:6px 10px;font-size:9px;letter-spacing:.18em;text-transform:uppercase;background:rgba(24,24,23,.6);color:#fff;pointer-events:none}
+.cs-modal .cmp-l{left:14px}
+.cs-modal .cmp-r{right:14px}
+.cs-modal .cs-final{background:#171817;color:#fff;padding-bottom:clamp(60px,10vh,110px)}
+.cs-modal .final-hero{position:relative;height:clamp(460px,82vh,820px);overflow:hidden}
+.cs-modal .final-hero img{position:absolute;inset:0;height:100%;object-fit:cover}
+.cs-modal .final-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(23,24,23,1) 0%,rgba(23,24,23,.2) 45%,transparent)}
+.cs-modal .final-copy{position:absolute;left:0;right:0;bottom:40px;z-index:2}
+.cs-modal .final-copy .eyebrow{color:#caae87}
+.cs-modal .final-copy h2{font-size:clamp(42px,6vw,84px);line-height:.92;margin:12px 0 0}
+.cs-modal .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.cs-modal .g-item{margin:0;position:relative;overflow:hidden;cursor:zoom-in;background:#2a2a29}
+.cs-modal .g-item.wide{grid-column:span 1}
+.cs-modal .gallery .g-item:nth-child(1){grid-column:span 2;grid-row:span 2}
+.cs-modal .g-item img{aspect-ratio:16/10;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.25,.1,.25,1),filter .5s}
+.cs-modal .g-item:hover img{transform:scale(1.06);filter:saturate(1.1)}
+.cs-modal .g-item figcaption{position:absolute;left:14px;bottom:12px;background:rgba(18,18,17,.6);backdrop-filter:blur(6px);padding:8px 12px;font-size:9px;letter-spacing:.18em;text-transform:uppercase}
+.cs-modal .cs-next{padding:clamp(60px,10vh,110px) 0}
+.cs-modal .next-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.cs-modal .next-card{position:relative;overflow:hidden;display:block;aspect-ratio:16/8;background:#222;color:#fff}
+.cs-modal .next-card img{position:absolute;inset:0;height:100%;object-fit:cover;filter:brightness(.62);transition:transform .8s,filter .5s}
+.cs-modal .next-card:hover img{transform:scale(1.05);filter:brightness(.5)}
+.cs-modal .next-card span{position:absolute;left:26px;top:24px;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+.cs-modal .next-card strong{position:absolute;left:26px;bottom:22px;font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,46px)}
+.cs-modal .cs-cta{text-align:center;padding-top:clamp(60px,9vh,100px)}
+.cs-modal .cs-cta h2{font-size:clamp(38px,4.6vw,64px);margin:0 0 10px}
+.cs-modal .cs-cta p{color:var(--muted);margin:0 0 26px}
+.cs-modal .cs-cta .btn{margin:6px}
+.lightbox{position:fixed;inset:0;z-index:200;background:rgba(12,12,11,.94);display:flex;align-items:center;justify-content:center}
+.lightbox[hidden]{display:none}
+.lightbox img{max-width:88vw;max-height:82vh;width:auto;object-fit:contain}
+.lightbox p{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#d3cfca;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.lightbox button{position:absolute;background:none;border:0;color:#fff;font-size:40px;cursor:pointer;padding:12px}
+.cs-modal .lb-close{top:14px;right:18px;font-size:28px!important}
+.cs-modal .lb-prev{left:14px}
+.cs-modal .lb-next{right:14px}
+.cs-modal .img-missing{background:repeating-linear-gradient(45deg,#ece6dc,#ece6dc 10px,#e4ddd1 10px,#e4ddd1 20px)!important;min-height:180px;display:grid;place-items:center}
+.cs-modal .img-missing::after{content:attr(data-missing);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.cs-modal .reveal{opacity:0;transform:translateY(46px);transition:opacity 1s cubic-bezier(.25,.1,.25,1),transform 1s cubic-bezier(.25,.1,.25,1)}
+.cs-modal .reveal.on{opacity:1;transform:none}
+.cs-modal a:focus-visible,.cs-modal .btn:focus-visible,.cs-modal .dtab:focus-visible{outline:2px solid var(--oxblood);outline-offset:3px}
+@media(max-width:900px){.cs-modal .cs-intro-grid,.cs-modal .sketch-grid,.cs-modal .materials,.cs-modal .room-body,.cs-modal .next-grid{grid-template-columns:1fr}
+.cs-modal .facts{grid-template-columns:repeat(3,1fr);row-gap:16px}
+.cs-modal .chapter-head{grid-template-columns:auto 1fr}
+.cs-modal .chapter-head p{grid-column:1/-1}
+.cs-modal .ideas{grid-template-columns:1fr}
+.cs-modal .options{grid-template-columns:1fr}
+.cs-modal .options .arrow{transform:rotate(90deg);justify-self:center}
+.cs-modal .room-steps{grid-template-columns:1fr}
+.cs-modal .step-card:not(:last-child)::after{right:50%;top:auto;bottom:-22px;transform:rotate(90deg)}
+.cs-modal .gallery{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.cs-modal .journey{top:58px}
+.cs-modal .journey a{flex:none;padding:13px 10px}
+.cs-modal .cs-hero h1{font-size:52px}
+.cs-modal .facts{grid-template-columns:1fr 1fr}
+.cs-modal .gallery{grid-template-columns:1fr}
+.cs-modal .gallery .g-item:nth-child(1){grid-column:auto;grid-row:auto}
+.cs-modal .swatches{grid-template-columns:1fr}
+.cs-modal .cs-hero-tag{display:none}}
+.cs-modal .paper.measured{transform:rotate(-.3deg);margin-bottom:38px;padding:10px;background:#f4eee2}
+.cs-modal .paper.measured img{aspect-ratio:auto;max-height:78vh;object-fit:contain}
+.cs-modal .step-card.pencil img{background:#f4eee2}
+@media(max-width:1100px){.cs-modal .room-steps{grid-template-columns:1fr 1fr}
+.cs-modal .step-card:nth-child(2)::after{display:none}}
+.cs-modal section[id],.cs-modal .room{scroll-margin-top:130px}
+.cs-modal .step-card,.cs-modal .paper,.cs-modal .sheet.big,.cs-modal .mat-img{cursor:zoom-in}
+.lightbox img.is-drawing{background:#fbfaf7;padding:10px}
+.cs-modal .room-steps.two{grid-template-columns:1fr 1fr}
+@media(max-width:1100px){.cs-modal .room-steps.two{grid-template-columns:1fr 1fr}
+.cs-modal .room-steps.two .step-card:nth-child(1)::after{display:block}}
+@media(max-width:700px){.cs-modal .room-steps.two{grid-template-columns:1fr}}
+.cs-modal .step-card.morph{isolation:isolate}
+.cs-modal .morph-sketch{position:absolute;inset:0;z-index:1;pointer-events:none}
+.cs-modal .morph-sketch img{width:100%;height:100%;object-fit:cover;aspect-ratio:auto}
+.cs-modal .step-card .step-tag{z-index:2}
+.cs-modal .room.on .morph-sketch{animation:sketchToFinal 7s cubic-bezier(.65,0,.35,1) 1.2s infinite}
+
+@keyframes sketchToFinal{0%,18%{clip-path:inset(0 0 0 0)}45%,80%{clip-path:inset(0 0 0 100%)}100%{clip-path:inset(0 0 0 0)}}
+.cs-modal .draw-in img{clip-path:inset(0 100% 0 0);transition:clip-path 1.8s cubic-bezier(.65,0,.35,1) .25s}
+.cs-modal .draw-in.on img,.cs-modal .room.on .draw-in img{clip-path:inset(0 0 0 0)}
+.cs-modal .cs-hero-img{animation:heroZoom 2.6s cubic-bezier(.25,.1,.25,1) both,heroDrift 26s ease-in-out 2.6s infinite alternate}
+
+@keyframes heroDrift{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.1) translate(-1.5%,-1%)}}
+.cs-modal .cs-hero-copy>*{opacity:0;transform:translateY(24px);animation:rise 1.1s cubic-bezier(.25,.1,.25,1) forwards}
+.cs-modal .cs-hero-copy>*:nth-child(1){animation-delay:.5s}
+.cs-modal .cs-hero-copy>*:nth-child(2){animation-delay:.75s}
+.cs-modal .cs-hero-copy>*:nth-child(3){animation-delay:1s}
+
+@keyframes rise{to{opacity:1;transform:none}}
+.cs-modal .g-item.reveal{transition-delay:calc(var(--i,0) * .12s)}
+.cs-modal .g-item img{transition:transform 1.2s cubic-bezier(.25,.1,.25,1),filter .6s}
+.cs-modal .g-item:hover img{transform:scale(1.06)}
+.cs-modal .swatches li{opacity:0;transform:translateX(-14px);transition:opacity .6s,transform .6s;transition-delay:calc(var(--i,0) * .09s + .3s)}
+.cs-modal .materials.on .swatches li{opacity:1;transform:none}
+.cs-modal .final-hero img{transition:transform .2s linear;will-change:transform}
+.cs-modal .compare .cmp-l,.cs-modal .compare .cmp-r{transition:opacity .4s}
+@media (prefers-reduced-motion:reduce){.cs-modal .room.on .morph-sketch{animation:none;clip-path:inset(0 0 0 100%)}
+.cs-modal .draw-in img{clip-path:none;transition:none}
+.cs-modal .cs-hero-img{animation:none}
+.cs-modal .cs-hero-copy>*{animation:none;opacity:1;transform:none}
+.cs-modal .swatches li{opacity:1;transform:none;transition:none}}
+.cs-modal .cs-marquee{overflow:hidden;white-space:nowrap;padding:clamp(18px,3vh,34px) 0;border-top:1px solid rgba(0,0,0,.08);border-bottom:1px solid rgba(0,0,0,.08)}
+.cs-modal .cs-marquee span{display:inline-block;font-family:var(--serif);font-size:clamp(56px,11vw,170px);line-height:1;color:transparent;-webkit-text-stroke:1px #1c1b19;opacity:.28;padding-right:.5em;animation:mq 38s linear infinite}
+
+@keyframes mq{to{transform:translateX(-100%)}}
+.cs-modal .g-item,.cs-modal .step-card,.cs-modal .mat-img{clip-path:inset(12% 0 0 0);transition:clip-path 1.3s cubic-bezier(.65,0,.35,1)}
+.cs-modal .g-item.on,.cs-modal .room.on .step-card,.cs-modal .materials.on .mat-img{clip-path:inset(0 0 0 0)}
+.cs-modal .cs-cursor{position:fixed;left:0;top:0;width:86px;height:86px;margin:-43px 0 0 -43px;border-radius:50%;background:var(--ink,#1c1b19);color:#fff;font:600 10px/86px Raleway,sans-serif;letter-spacing:.18em;text-align:center;text-transform:uppercase;pointer-events:none;z-index:9999;transform:scale(0);transition:transform .35s cubic-bezier(.25,.1,.25,1)}
+.cs-modal .cs-cursor.show{transform:scale(1)}
+@media (hover:none){.cs-modal .cs-cursor{display:none}}
+@media (prefers-reduced-motion:reduce){.cs-modal .cs-marquee span{animation:none}
+.cs-modal .g-item,.cs-modal .step-card,.cs-modal .mat-img{clip-path:none}}
+.cs-modal .split .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.cs-modal .split .w>span{display:inline-block;transform:translateY(108%);transition:transform 1.05s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d) * 55ms)}
+.cs-modal .split.on .w>span,.cs-modal .on .split .w>span,.cs-modal .reveal.on .split .w>span{transform:none}
+.cs-modal .cs-hero-copy h1.split{opacity:1;animation:none;transform:none}
+.cs-modal .hs{position:relative}
+.cs-modal .hs-sticky{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;align-items:center}
+.cs-modal .hs .gallery{display:flex!important;gap:24px;width:max-content;padding:0 6vw;will-change:transform;grid-template-columns:none!important}
+.cs-modal .hs .g-item{width:min(64vw,920px);flex:none;clip-path:inset(0 0 0 0)}
+.cs-modal .hs .g-item img{aspect-ratio:16/10;height:auto;width:100%;object-fit:cover}
+.cs-modal .hs .g-item figcaption{margin-top:10px}
+.cs-modal .hs.flat .hs-sticky{position:static;height:auto;display:block}
+.cs-modal .hs.flat .gallery{display:grid!important;width:auto;transform:none!important;grid-template-columns:1fr 1fr!important;padding:0}
+.cs-modal .hs.flat .g-item{width:auto}
+@media(max-width:800px){.cs-modal .hs.flat .gallery{grid-template-columns:1fr!important}}
+.cs-modal .room-head h3{transform-origin:left center;transition:transform .15s linear;will-change:transform}
+@media (prefers-reduced-motion:reduce){.cs-modal .split .w>span{transform:none;transition:none}
+.cs-modal .room-head h3{transform:none!important}}
+.cs-modal .room-body.solo{display:block;margin-top:clamp(18px,3vh,30px)}
+.cs-modal .room-body.solo .room-copy{max-width:760px}
+.cs-modal .compare .cmp-handle{position:absolute;top:50%;left:clamp(27px,var(--pos),calc(100% - 27px));width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:#fff;color:#1c1b19;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(0,0,0,.28);pointer-events:none;z-index:3;animation:cmpPulse 2.2s ease-in-out infinite}
+.cs-modal .compare .cmp-hint{position:absolute;left:clamp(65px,var(--pos),calc(100% - 65px));top:calc(50% + 40px);transform:translateX(-50%);background:rgba(28,27,25,.82);color:#fff;font:600 10px/1 Raleway,sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:8px 12px;border-radius:30px;white-space:nowrap;pointer-events:none;z-index:3;transition:opacity .4s}
+.cs-modal .compare.touched .cmp-hint{opacity:0}
+.cs-modal .compare.touched .cmp-handle{animation:none}
+.cs-modal .compare:hover .cmp-handle{transform:scale(1.08)}
+
+@keyframes cmpPulse{0%,100%{box-shadow:0 6px 24px rgba(0,0,0,.28),0 0 0 0 rgba(255,255,255,.7)}50%{box-shadow:0 6px 24px rgba(0,0,0,.28),0 0 0 14px rgba(255,255,255,0)}}
+@media (prefers-reduced-motion:reduce){.cs-modal .compare .cmp-handle{animation:none}}
+.cs-modal .eyebrow,.cs-modal .cs-title small{display:none!important}
+/* project layers inside V3 */
+body.cs-open{overflow:hidden}
+.cs-modal{position:fixed;inset:0;z-index:150;background:var(--paper);display:flex;flex-direction:column;animation:csIn .45s cubic-bezier(.25,.1,.25,1)}
+.cs-modal[hidden]{display:none}
+@keyframes csIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.cs-bar{flex:none;height:62px;display:flex;align-items:center;gap:18px;padding:0 max(18px,calc((100vw - 1280px)/2));background:rgba(251,250,247,.97);border-bottom:1px solid var(--line)}
+.cs-bar .cs-close{background:none;border:1px solid var(--ink);padding:10px 14px;font:600 10px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:.25s}
+.cs-bar .cs-close:hover{background:var(--ink);color:#fff}
+.cs-bar .cs-title{font-family:var(--serif);font-size:20px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cs-bar .cs-title small{font:600 9px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--oxblood);margin-right:10px}
+.cs-bar .btn{min-height:40px!important;padding:0 18px!important}
+.cs-scroll{flex:1;overflow-y:auto;overflow-x:hidden;scroll-behavior:smooth}
+.cs-modal .journey{top:0}
+.cs-modal .cs-hero{height:clamp(480px,calc(100vh - 62px),860px)}
+.cs-modal section[id],.cs-modal .room{scroll-margin-top:60px}
+@media(max-width:600px){.cs-bar .btn{display:none}.cs-bar .cs-title{font-size:16px}}
+
+</style>
+<style>
+#services{background:#3d1714!important;color:#f6efe6;padding:clamp(70px,12vh,130px) 0!important}
+#services .section-head h2,#services .section-head h2 *{color:#f6efe6!important}#services .section-head h2 em,#services .section-head h2 i{color:#e8bfb4!important}
+#services .section-head p{color:rgba(246,239,230,.78)!important}
+.discipline-grid.three{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:28px!important;margin-top:40px}
+.svc3{background:#f6efe6!important;color:#1c1917;padding:0!important;border:0!important;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 20px 50px rgba(0,0,0,.25);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.svc3:hover{transform:translateY(-8px)}
+.svc3-img{position:relative;height:240px;overflow:hidden}.svc3-img img{width:100%;height:100%;object-fit:cover;transition:transform 1s}.svc3:hover .svc3-img img{transform:scale(1.06)}
+.svc3-no{position:absolute;left:18px;bottom:8px;font:400 64px/1 "DM Serif Display",serif;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.45)}
+.svc3-body{padding:26px 26px 28px;display:flex;flex-direction:column;flex:1}
+.svc3 h3{font:400 30px/1.05 "DM Serif Display",serif!important;color:#1c1917!important;margin:0 0 10px!important}
+.svc3 p{color:#5a534b!important;margin:0 0 16px!important;font-size:15px!important}
+.svc3 ul{list-style:none!important;padding:0!important;margin:0 0 22px!important;display:grid;gap:9px}
+.svc3 li{position:relative;padding-left:28px!important;font-size:15px!important;color:#1c1917!important}.svc3 li:before{content:"✓"!important;position:absolute;left:0;top:0;width:19px;height:19px;border-radius:50%;background:#7a2a22;color:#fff;font-size:11px;line-height:19px;text-align:center;display:block!important}
+.svc3-cta{margin-top:auto;align-self:flex-start;background:#1c1917;color:#fff!important;padding:13px 20px;font:600 11px Raleway;letter-spacing:.16em;text-transform:uppercase;transition:background .3s}.svc3-cta:hover{background:#7a2a22}
+@media(max-width:900px){.discipline-grid.three{grid-template-columns:1fr!important}}
+</style><script>addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.svc3-cta');if(!a)return;var s=document.querySelector('#enquiryForm select[name=type]');if(s){[].forEach.call(s.options,function(o){if(o.text===a.dataset.svc)s.value=o.value})}});</script><style>
+body.v5{background:#1c1917;color:#f4efe8;margin:0;font:400 15px/1.6 Raleway,sans-serif}
+.v5 a{color:inherit;text-decoration:none}.v5 h1,.v5 h2,.v5 h3{font-family:"DM Serif Display",serif;font-weight:400;margin:0;color:inherit}
+.v5h{position:fixed;inset:0 0 auto 0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:16px clamp(16px,3vw,44px);mix-blend-mode:difference;color:#fff}
+.v5logo img{width:150px;display:block;filter:invert(1) brightness(1.4)}.v5nav{display:flex;gap:28px;align-items:center}
+.v5nav a{font:600 11px Raleway;letter-spacing:.18em;text-transform:uppercase;color:#fff;background:none}.v5nav .v5cta{border:1px solid #fff;padding:9px 15px}
+.v5menu{display:none;background:none;border:0;width:34px;height:34px;flex-direction:column;justify-content:center;gap:7px;cursor:pointer}.v5menu i{display:block;height:1px;background:#fff}
+body.cs-open .v5h{display:none}
+.pin{position:sticky;top:0;height:100vh;overflow:hidden}
+.go{display:inline-flex;align-items:center;gap:12px;font:600 11px Raleway;letter-spacing:.18em;text-transform:uppercase}.go i{width:40px;height:1px;background:currentColor;transition:width .4s}.go:hover i,.sl:hover .go i{width:70px}
+/* reel */
+/* default pinned heights (match LEN in the JS) so the landing already fills the screen before the script runs */
+@media(min-width:901px){.reel{height:420vh}.say{height:240vh}.mimi{height:260vh}.serv{height:230vh}.proc{height:320vh}}
+.track{display:flex;height:100%;align-items:center;gap:6vw;padding:0 10vw 0 6vw;will-change:transform}
+.lead{flex:none;width:min(40vw,560px);display:flex;flex-direction:column;gap:26px}.lead .kick{font:600 10px Raleway;letter-spacing:.24em;text-transform:uppercase;color:#e8bfb4}
+.lead h1{font-size:clamp(52px,6.4vw,104px);line-height:.92;letter-spacing:-.03em}.lead.tail h2{font-size:clamp(44px,5vw,80px);line-height:.95}
+.lead h1 span{display:inline-block;overflow:hidden;vertical-align:top}.lead h1 span>span{display:inline-block;transform:translateY(105%);animation:v5up 1.1s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes v5up{to{transform:none}}
+.sl{flex:none;width:min(74vw,1160px);height:72vh;display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(20px,3vw,48px);align-items:end}
+.sl figure{margin:0;position:relative;height:100%;overflow:hidden;border-radius:10px;clip-path:inset(8% 0 8% 0 round 10px);transition:clip-path 1.1s cubic-bezier(.65,0,.35,1)}
+.sl.on figure{clip-path:inset(0 0 0 0 round 10px)}
+.sl figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.6s cubic-bezier(.2,.8,.2,1)}.sl.on figure img{transform:scale(1)}
+.sl figure .final-reveal{clip-path:inset(0 100% 0 0);transition:clip-path .9s cubic-bezier(.65,0,.35,1),transform 1.6s}.sl:hover figure .final-reveal,.sl:focus-visible figure .final-reveal{clip-path:inset(0 0 0 0)}
+.cap{padding-bottom:2vh}.cap>*{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}.sl.on .cap>*{opacity:1;transform:none}
+.sl.on .cap>*:nth-child(2){transition-delay:.08s}.sl.on .cap>*:nth-child(3){transition-delay:.16s}.sl.on .cap>*:nth-child(4){transition-delay:.24s}.sl.on .cap>*:nth-child(5){transition-delay:.32s}
+.no{font:400 22px "DM Serif Display",serif;color:rgba(255,255,255,.6)}.cap h2{font-size:clamp(40px,4.4vw,74px);line-height:.95;margin:8px 0 14px;letter-spacing:-.02em}.cap p{color:rgba(255,255,255,.8);margin:0 0 20px;max-width:360px}
+.sw{list-style:none;padding:0;margin:0 0 26px;display:flex;gap:8px}.sw li{width:22px;height:22px;border-radius:50%;border:1px solid rgba(255,255,255,.4)}
+.hud{position:absolute;left:clamp(16px,4vw,56px);right:clamp(16px,4vw,56px);bottom:4vh;display:flex;align-items:center;gap:20px;font:600 11px Raleway;letter-spacing:.2em;transition:opacity .5s}
+.bar{flex:1;height:1px;background:rgba(255,255,255,.25);position:relative}.bar i{position:absolute;left:0;top:-1px;height:3px;background:#fff;width:0}.cnt b{font:400 28px "DM Serif Display",serif;margin-right:6px}
+/* statement */
+.say .pin{display:flex;align-items:center;padding:0 clamp(16px,7vw,120px)}
+.fill{font:400 clamp(32px,4.2vw,68px)/1.12 "DM Serif Display",serif;letter-spacing:-.02em;margin:0;max-width:1200px}.fill span{color:rgba(244,239,232,.16);transition:color .35s}.fill span.lit{color:#f4efe8}
+/* founder */
+.mimi .pin{display:flex;align-items:center}.mimi-grid{width:min(1200px,calc(100% - 64px));margin:auto;display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,96px);align-items:center}
+.mimi-photo{margin:0;height:76vh;overflow:hidden;border-radius:10px;clip-path:inset(30% 30% 30% 30% round 10px)}.mimi-photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.25)}
+.mimi-copy>*{opacity:0;transform:translateY(30px)}.mimi-copy h2{font-size:clamp(40px,4.2vw,68px);line-height:.98;margin-bottom:24px}.mimi-copy p{color:rgba(244,239,232,.82);max-width:520px}
+.mimi-copy blockquote{font:400 clamp(22px,2vw,30px)/1.3 "DM Serif Display",serif;margin:26px 0;padding-left:22px;border-left:2px solid #e8bfb4;color:#f4efe8}.mimi-copy .sig{color:#e8bfb4;font-size:13px;letter-spacing:.06em}
+/* services */
+.serv .pin{display:flex;align-items:center}.serv-wrap{width:min(1280px,calc(100% - 64px));margin:auto}
+.serv h2{font-size:clamp(44px,5vw,84px);line-height:.95;margin-bottom:clamp(22px,4vh,40px)}
+.sc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.sc{background:#f6efe6;color:#1c1917;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;opacity:0;transform:translateY(80px);box-shadow:0 24px 60px rgba(0,0,0,.35);transition:box-shadow .4s}
+.sc:hover{box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.sc-img{position:relative;height:clamp(150px,24vh,260px);overflow:hidden}.sc-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.15);transition:transform 1s}.sc:hover .sc-img img{transform:scale(1.04)!important}
+.sc-no{position:absolute;left:18px;bottom:6px;font:400 64px/1 "DM Serif Display",serif;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.5)}
+.sc-body{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
+.sc h3{font-size:clamp(21px,1.8vw,28px);line-height:1.05;margin-bottom:8px;color:#1c1917}
+.sc p{color:#5a534b;margin:0 0 14px;font-size:14px}
+.sc ul{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:7px}.sc li{position:relative;padding-left:27px;font-size:14px}
+.sc li:before{content:"✓";position:absolute;left:0;top:1px;width:18px;height:18px;border-radius:50%;background:#123b3b;color:#fff;font-size:10px;line-height:18px;text-align:center}
+.v5 .sc-cta{color:#fff}.sc-cta{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:10px;background:#1c1917;color:#fff;padding:12px 18px;font:600 10px Raleway;letter-spacing:.16em;text-transform:uppercase}
+.sc-cta i{width:22px;height:1px;background:#fff;transition:width .3s}.sc-cta:hover i{width:36px}.sc-cta:hover{background:#7a2a22}
+/* process */
+.proc .pin{display:grid;grid-template-rows:auto 1fr auto auto;gap:3vh;padding:13vh clamp(16px,5vw,80px) 6vh}
+.proc h2{font-size:clamp(38px,4vw,66px);line-height:1}
+.proc-media{position:relative;border-radius:10px;overflow:hidden;min-height:0}.proc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.proc-media .final-reveal{clip-path:inset(0 0 0 100%)}
+.proc-media .tag{position:absolute;top:16px;font:600 10px Raleway;letter-spacing:.2em;text-transform:uppercase;background:rgba(0,0,0,.55);padding:7px 11px;border-radius:30px}.tag.a{left:16px}.tag.b{right:16px}
+.proc-steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}.proc-steps li{opacity:.3;transition:opacity .5s}.proc-steps li.on{opacity:1}
+.proc-steps b{font:400 18px "DM Serif Display",serif;color:#e8bfb4}.proc-steps h3{font-size:26px;margin:2px 0 4px}.proc-steps p{margin:0;font-size:14px;color:rgba(244,239,232,.78)}
+.proc-line{height:1px;background:rgba(255,255,255,.2);position:relative}.proc-line i{position:absolute;left:0;top:-1px;height:3px;background:#e8bfb4;width:0}
+/* contact */
+.v5contact{padding:18vh clamp(16px,6vw,96px) 0;min-height:100vh;display:flex;flex-direction:column}
+.cwrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,96px);flex:1}.cwrap h2{font-size:clamp(42px,5vw,84px);line-height:.95;margin-bottom:22px}.cwrap p{color:rgba(244,239,232,.82);max-width:460px}
+.cmail a{font:400 26px "DM Serif Display",serif;border-bottom:1px solid #e8bfb4}
+.v5contact form{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px;align-content:start}.v5contact label{display:flex;flex-direction:column;gap:6px;font:600 10px Raleway;letter-spacing:.18em;text-transform:uppercase;color:#e8bfb4}.v5contact .full{grid-column:1/-1}
+.v5contact input:not([type=hidden]):not([type=checkbox]),.v5contact select,.v5contact textarea{background:rgba(255,255,255,.1);border:1.5px solid rgba(244,239,232,.55);color:#f4efe8;font:400 16px Raleway;padding:14px 16px;outline:none;border-radius:8px;transition:border-color .2s,background .2s,box-shadow .2s;width:100%;box-sizing:border-box}.v5contact select option{color:#1c1917}
+.v5contact input::placeholder,.v5contact textarea::placeholder{color:rgba(244,239,232,.5)}
+.v5contact input:hover,.v5contact select:hover,.v5contact textarea:hover{border-color:rgba(244,239,232,.85)}
+.v5contact input:focus,.v5contact select:focus,.v5contact textarea:focus{border-color:#e8bfb4;background:rgba(255,255,255,.16);box-shadow:0 0 0 3px rgba(232,191,180,.25)}
+.v5contact textarea{min-height:130px;resize:vertical}
+#formMessage{font:500 16px Raleway!important;color:#f4efe8!important;margin:4px 0 0}#formMessage:not(:empty){background:rgba(232,191,180,.18);border-left:3px solid #e8bfb4;padding:12px 16px;border-radius:6px}.v5contact label{font-size:11px!important}.v5contact button{justify-self:start;background:#f4efe8;color:#1c1917;border:0;padding:16px 28px;font:600 11px Raleway;letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.v5f{display:flex;justify-content:space-between;gap:20px;padding:40px 0 30px;margin-top:10vh;border-top:1px solid rgba(255,255,255,.15);font-size:12px;letter-spacing:.08em;color:rgba(244,239,232,.6)}
+.reveal-up{opacity:0;transform:translateY(40px);transition:opacity 1s,transform 1s cubic-bezier(.2,.8,.2,1)}.reveal-up.in{opacity:1;transform:none}
+@media(max-width:900px){.pin{position:static;height:auto}.reel .pin{overflow:visible}.track{flex-direction:column;padding:96px 16px 40px;gap:64px;transform:none!important}.lead{width:100%}.sl{width:100%;height:auto;grid-template-columns:1fr}.sl figure{height:52vh;clip-path:none}.sl figure img{transform:none}.cap>*{opacity:1;transform:none}.hud{display:none}
+.say .pin{padding:14vh 20px}.fill span{color:#f4efe8}.mimi-grid,.serv-grid,.cwrap{grid-template-columns:1fr;width:calc(100% - 32px)}.mimi .pin,.serv .pin{padding:12vh 0}.mimi-photo{height:60vh;clip-path:none}.mimi-photo img{transform:none}.mimi-copy>*{opacity:1;transform:none}
+.sc-grid{grid-template-columns:1fr}.sc{opacity:1;transform:none}.sc-img img{transform:none}.proc .pin{padding:12vh 16px;display:block}.proc-media{height:44vh;margin:20px 0}.proc-steps{grid-template-columns:1fr 1fr}.proc-steps li{opacity:1}.proc-line{display:none}.v5contact form{grid-template-columns:1fr}
+.v5nav{display:none}.v5menu{display:flex}.v5h.open{mix-blend-mode:normal}.v5h.open .v5nav{display:flex;position:fixed;inset:0;flex-direction:column;justify-content:center;background:#1c1917;z-index:-1}.v5h.open .v5nav a{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.sl figure,.mimi-photo{clip-path:none!important}.sl figure img,.mimi-photo img{transform:none!important}.cap>*,.mimi-copy>*,.sc{opacity:1!important;transform:none!important}.fill span{color:#f4efe8}}
+</style></head>
+<body class="v5">
+<div class="v5h" role="banner"><a class="v5logo" href="#top" aria-label="Studio Remi home"><img src="images/logo.png?v=3" alt="Studio Remi"></a>
+<div class="v5nav" role="navigation"><a href="#studio">Studio</a><a href="all-projects.html">Projects</a><a href="#services">Services</a><a href="#process">Process</a><a class="v5cta" href="#contact">Enquire</a></div>
+<button class="v5menu" aria-label="Menu"><i></i><i></i></button></div>
+<main id="top">
+<section class="reel" id="portfolio" data-pin="reel"><div class="pin"><div class="track">
+  <div class="lead" data-bg="#1c1917"><span class="kick">Studio Remi · Interior design · London</span><h1>Homes with character, warmth and presence.</h1><a class="go" href="all-projects.html">All projects <i></i></a></div>
+  <a class="sl" href="#project-orchard-lane" data-bg="#c4402f"><figure><img src="images/WEBSITE%20NEW/ORCHARD%20LANE/SR_OL2-living-sketch.jpeg" alt="Orchard Lane House sketch"><img class="final-reveal" src="images/WEBSITE%20NEW/ORCHARD%20LANE/SR_OL2-living.png" alt="Orchard Lane House final design" loading="lazy" decoding="async"></figure><div class="cap"><span class="no">01</span><h2>Orchard Lane House</h2><p>A 1960s glass pavilion in an old orchard, warmed with colour.</p><ul class="sw"><li style=background:#c4402f></li><li style=background:#1e6b6b></li><li style=background:#d1a032></li><li style=background:#b06a3b></li><li style=background:#8a5530></li></ul><span class="go">Open the project <i></i></span></div></a><a class="sl" href="#project-still-house" data-bg="#b5503c"><figure><img src="images/WEBSITE%20NEW/STILL%20HOUSE/living-sketch.png" alt="Still House sketch"><img class="final-reveal" src="images/WEBSITE%20NEW/STILL%20HOUSE/living-render.png" alt="Still House final design" loading="lazy" decoding="async"></figure><div class="cap"><span class="no">02</span><h2>Still House</h2><p>A 1930s Art Deco villa, warmed with terracotta, travertine and brass.</p><ul class="sw"><li style=background:#b5503c></li><li style=background:#e8bfb4></li><li style=background:#7a3a24></li><li style=background:#e3d3b8></li><li style=background:#7a4a26></li></ul><span class="go">Open the project <i></i></span></div></a><a class="sl" href="#project-linea-house" data-bg="#ece6dc"><figure><img src="images/WEBSITE%20NEW/LINEA%20HOUSE/living-sketch.webp" alt="Linea House sketch"><img class="final-reveal" src="images/WEBSITE%20NEW/LINEA%20HOUSE/living-render.webp" alt="Linea House final design" loading="lazy" decoding="async"></figure><div class="cap"><span class="no">03</span><h2>Linea House</h2><p>A calm, gallery-like townhouse in warm minimalism.</p><ul class="sw"><li style=background:#ece6dc></li><li style=background:#d8c4a4></li><li style=background:#d9c9ad></li><li style=background:#3a2c22></li><li style=background:#4b5226></li></ul><span class="go">Open the project <i></i></span></div></a><a class="sl" href="#project-belgrave-house" data-bg="#5b5a2a"><figure><img src="images/WEBSITE%20NEW/BELGRAVE%20HOUSE/living-sketch.webp" alt="Belgrave House sketch"><img class="final-reveal" src="images/WEBSITE%20NEW/BELGRAVE%20HOUSE/living-render.png" alt="Belgrave House final design" loading="lazy" decoding="async"></figure><div class="cap"><span class="no">04</span><h2>Belgrave House</h2><p>A traditional English townhouse with true Victorian interiors.</p><ul class="sw"><li style=background:#5b5a2a></li><li style=background:#6e1f2a></li><li style=background:#b58b3c></li><li style=background:#efe6d2></li><li style=background:#5a2a1c></li></ul><span class="go">Open the project <i></i></span></div></a>
+  <div class="lead tail" data-bg="#1c1917"><h2>Every home<br>begins with a sketch.</h2><a class="go" href="all-projects.html">View all projects <i></i></a></div>
+</div><div class="hud"><span class="cnt"><b>01</b>/ 04</span><div class="bar"><i></i></div><span class="scroll">Scroll</span></div></div></section>
+
+<section class="say" id="studio" data-pin="say" data-bg="#4a1c1a"><div class="pin"><p class="fill"><span>A</span> <span>well-designed</span> <span>room</span> <span>should</span> <span>feel</span> <span>warm</span> <span>before</span> <span>it</span> <span>feels</span> <span>impressive.</span> <span>Studio</span> <span>Remi</span> <span>is</span> <span>a</span> <span>London</span> <span>interior</span> <span>design</span> <span>studio</span> <span>creating</span> <span>colourful,</span> <span>characterful</span> <span>homes,</span> <span>from</span> <span>the</span> <span>first</span> <span>pencil</span> <span>sketch</span> <span>to</span> <span>the</span> <span>final</span> <span>styled</span> <span>room.</span></p></div></section>
+
+<section class="mimi" data-pin="mimi" data-bg="#2b2420"><div class="pin"><div class="mimi-grid">
+  <figure class="mimi-photo"><img src="images/founder.webp" alt="MIMI, founder of Studio Remi" loading="lazy" decoding="async"></figure>
+  <div class="mimi-copy"><h2>Design led by instinct, built on detail.</h2>
+  <p>Studio Remi was founded to create homes that are lived in, not just looked at. As Founder &amp; Lead Interior Designer, MIMI works directly with every client from the first walkthrough to the final styling pass.</p>
+  <p>Her approach blends a trained eye for proportion and materiality with an instinct for atmosphere: the kind of detail that makes a space feel personal rather than staged.</p>
+  <blockquote>“I don’t design rooms just to be photographed. I design them to be lived in, and to make people feel something the moment they walk through the door.”</blockquote>
+  <p class="sig"><strong>MIMI</strong><br>Founder &amp; Lead Interior Designer</p></div></div></div></section>
+
+<section class="serv" id="services" data-pin="serv" data-bg="#123b3b"><div class="pin"><div class="serv-wrap">
+  <h2>Four ways we work.</h2><div class="sc-grid"><article class="sc"><div class="sc-img"><img src="images/WEBSITE%20NEW/LINEA%20HOUSE/kitchen-render.webp" alt="Full interior design scope" loading="lazy" decoding="async"><span class="sc-no">01</span></div><div class="sc-body"><h3>Full interior design scope</h3><p>The complete service, from first sketch to finished home.</p><ul><li>Layout, colour &amp; lighting</li><li>Kitchens, bathrooms &amp; joinery</li><li>Furniture, sourcing &amp; procurement</li><li>Managed through to installation</li></ul><a class="sc-cta" href="#contact" data-svc="Full interior design scope">Enquire about this <i></i></a></div></article><article class="sc"><div class="sc-img"><img src="images/WEBSITE%20NEW/BELGRAVE%20HOUSE/bedroom-render.webp" alt="Interior styling / decorating" loading="lazy" decoding="async"><span class="sc-no">02</span></div><div class="sc-body"><h3>Interior styling / decorating</h3><p>For homes that work but need a new feeling, so every room feels finished.</p><ul><li>Colour &amp; wallpaper</li><li>Fabrics &amp; soft furnishings</li><li>Lighting &amp; furniture</li><li>Art &amp; accessories</li></ul><a class="sc-cta" href="#contact" data-svc="Interior styling / decorating">Enquire about this <i></i></a></div></article><article class="sc"><div class="sc-img"><img src="images/WEBSITE%20NEW/STILL%20HOUSE/bedroom-render.webp" alt="Interior staging" loading="lazy" decoding="async"><span class="sc-no">03</span></div><div class="sc-body"><h3>Interior staging</h3><p>Homes prepared for sale or letting, shown at their very best.</p><ul><li>Furniture &amp; art for every room</li><li>Styling for photography &amp; viewings</li><li>Ready for sale or letting</li><li>Install &amp; collection</li></ul><a class="sc-cta" href="#contact" data-svc="Interior staging">Enquire about this <i></i></a></div></article><article class="sc"><div class="sc-img"><img src="images/WEBSITE%20NEW/ORCHARD%20LANE/SR_OL2-bedroom.webp" alt="Airbnb / short‑let set‑up" loading="lazy" decoding="async"><span class="sc-no">04</span></div><div class="sc-body"><h3>Airbnb / short‑let set‑up</h3><p>Short-stay homes designed to photograph beautifully, earn great reviews and stand up to guests.</p><ul><li>Guest-ready furniture &amp; layout</li><li>Durable, easy-care fabrics &amp; finishes</li><li>Linens, kitchen kit &amp; essentials</li><li>Styled for listing photos</li></ul><a class="sc-cta" href="#contact" data-svc="Airbnb / short‑let set‑up">Enquire about this <i></i></a></div></article></div></div></div></section>
+
+<section class="proc" id="process" data-pin="proc" data-bg="#1d2a22"><div class="pin">
+  <h2>From first sketch to finished home.</h2>
+  <div class="proc-media"><img src="images/WEBSITE%20NEW/BELGRAVE%20HOUSE/living-sketch.webp" alt="Belgrave House drawing room, sketch" loading="lazy" decoding="async"><img class="final-reveal" src="images/WEBSITE%20NEW/BELGRAVE%20HOUSE/living-render.png" alt="Belgrave House drawing room, final design" loading="lazy" decoding="async"><span class="tag a">Sketch</span><span class="tag b">Final</span></div>
+  <ol class="proc-steps"><li><b>01</b><h3>Discover</h3><p>We learn how you live, what the home needs to do and how you want it to feel.</p></li><li><b>02</b><h3>Sketch</h3><p>Loose sketches find the mood: light, layout, colour and the view.</p></li><li><b>03</b><h3>Design</h3><p>Colour, materials, lighting, joinery and furniture, every choice with a reason.</p></li><li><b>04</b><h3>Deliver</h3><p>Sourcing, installation and styling bring it together into a finished, lived-in home.</p></li></ol><div class="proc-line"><i></i></div></div></section>
+
+<section class="v5contact" id="contact" data-bg="#4a1c1a"><div class="cwrap">
+  <div><h2>Ready to make your home feel like yours?</h2><p>Tell us a little about your home, what you would like to change and where it is. Studio Remi works across London and surrounding areas.</p>
+  <p class="cmail"><a href="mailto:hello@studioremi.co.uk">hello@studioremi.co.uk</a></p></div>
+  <form id="enquiryForm" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="e0c7b8a6-adf3-40b2-856c-242101d31d78"><input type="hidden" name="subject" value="New enquiry from the Studio Remi website"><input type="hidden" name="from_name" value="Studio Remi website"><input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off"><label>Name<input required name="name" autocomplete="name" placeholder="Your full name"></label><label>Email<input required type="email" name="email" autocomplete="email" placeholder="you@example.com"></label>
+  <label>Project type<select name="type"><option>Full interior design scope</option><option>Interior styling / decorating</option><option>Interior staging</option><option>Airbnb / short‑let set‑up</option><option>Not sure yet</option></select></label>
+  <label>Location<input name="location" placeholder="e.g. London"></label><label class="full">Tell us about your project<textarea name="message" rows="4" placeholder="Your home, the rooms, your timeline and anything you would love to change"></textarea></label>
+  <button type="submit">Send enquiry</button><p id="formMessage" class="full"></p></form></div>
+  <div class="v5f"><span>© <span id="year"></span> Studio Remi</span><span>Interior design · London</span><a href="#top">Back to top ↑</a></div></section>
+</main>
+<div class="cs-modal" id="project-orchard-lane" role="dialog" aria-modal="true" aria-label="Orchard Lane House" hidden><div class="cs-bar"><button class="cs-close" type="button" aria-label="Close project">← All projects</button><div class="cs-title">Orchard Lane House</div><a class="btn dark" href="#contact">Start a project</a></div><div class="cs-scroll"><section class="cs-hero"><img class="cs-hero-img" data-img="orchard-lane/living-render.webp" alt="Orchard Lane House living room" data-name="living-render" onerror="imgMissing(this)"><div class="cs-hero-copy shell"><span class="eyebrow">Concept project 01 · Mid-century modernist house</span><h1>Orchard Lane House</h1><p>A 1960s glass pavilion in an old orchard, warmed with colour.</p></div><div class="cs-hero-tag">Blackheath, London</div></section><div class="journey" role="navigation" aria-label="Project chapters"><div class="shell journey-inner"><a href="#ol-intro"><b>00</b>Introduction</a><a href="#ol-sketches"><b>01</b>Sketches</a><a href="#ol-development"><b>02</b>The palette</a><a href="#ol-rooms"><b>03</b>Room by room</a><a href="#ol-final"><b>04</b>Final visualisations</a></div><div class="journey-progress"><i></i></div></div><section class="cs-intro" id="ol-intro"><div class="shell cs-intro-grid"><div class="reveal"><span class="eyebrow">The brief</span><h2>A young family bought a single-storey 1960s modernist house with glass walls that open straight onto an old apple orchard. Decades of alterations had hidden its character. They wanted it restored, warm and full of colour, a house for long weekends, records and friends around the fire.</h2></div><div class="reveal"><span class="eyebrow">The concept</span><p>We restored what made the house special: the cedar-lined ceilings, the pale brick fireplace wall and the long glass walls to the orchard, and brought back the sunken conversation pit at the heart of the living room. Every room looks out to the trees.</p><p>The palette comes straight from the period: tomato red, teal and mustard against warm cedar, teak, honey cork and white terrazzo. Furniture is low and generous, joinery is built-in teak, and every colour is used with confidence rather than as an accent.</p><p class="cs-context"><strong>Context.</strong> An existing 1960s single-storey modernist house in Blackheath, with flat cedar-lined roofs, floor-to-ceiling glazing and a long garden of old apple trees. Our brief covered the full interior: restoration of original features, colour, kitchen and bathroom design, joinery, lighting and furniture.</p></div></div><div class="shell"><dl class="facts reveal"><div><dt>Location</dt><dd>Blackheath, London</dd></div><div><dt>Type</dt><dd>Mid-century modernist house</dd></div><div><dt>Rooms</dt><dd>3 bedrooms</dd></div><div><dt>Status</dt><dd>Concept project</dd></div><div><dt>Year</dt><dd>2026</dd></div></dl><p class="concept-note">This is a concept project created by Studio Remi to show our interior design process, from first idea to finished rooms. The house, clients and images are illustrative.</p></div></section><section class="cs-chapter" id="ol-sketches"><div class="shell"><div class="chapter-head reveal"><span class="chapter-num">01</span><div><span class="eyebrow">Initial concept &amp; sketches</span><h2>It starts with a pencil.</h2></div><p>Every project begins on paper: loose sketches of the rooms, the light, the colours and the view, long before anything is final.</p></div><div class="sketch-grid"><figure class="paper reveal"><img class="" data-img="orchard-lane/kitchen-sketch.webp" alt="Kitchen concept sketch" loading=lazy data-name="kitchen-sketch" onerror="imgMissing(this)"><figcaption>First sketch · the kitchen</figcaption></figure><figure class="paper reveal"><img class="" data-img="orchard-lane/bedroom-sketch.webp" alt="Bedroom concept sketch" loading=lazy data-name="bedroom-sketch" onerror="imgMissing(this)"><figcaption>First sketch · the bedroom</figcaption></figure></div><div class="ideas"><article class="idea reveal"><span>01</span><h3>Restore, then add colour</h3><p>The original cedar, brick and glass are repaired first; colour comes in through upholstery, tiles and joinery.</p></article><article class="idea reveal"><span>02</span><h3>A pit for gathering</h3><p>The sunken conversation pit returns as the social heart of the house, around the open fire.</p></article><article class="idea reveal"><span>03</span><h3>Every room in the orchard</h3><p>Glass walls and low furniture keep the old apple trees in view from every room.</p></article></div></div></section><section class="cs-chapter alt" id="ol-development"><div class="shell"><div class="chapter-head reveal"><span class="chapter-num">02</span><div><span class="eyebrow">The palette</span><h2>From sketch to a scheme.</h2></div><p>The sketches become a scheme: colour, pattern, materials, lighting and furniture, tested against how the clients will actually live until every choice has a reason.</p></div><div class="materials reveal"><figure class="mat-img"><img class="" data-img="orchard-lane/materials.webp" alt="Material sample board" loading=lazy data-name="materials" onerror="imgMissing(this)"></figure><div class="mat-copy"><span class="eyebrow">Material study</span><h3>A short palette, used well.</h3><ul class="swatches"><li style="--i:0"><i style="background:#c4402f"></i>Tomato red</li><li style="--i:1"><i style="background:#1e6b6b"></i>Teal</li><li style="--i:2"><i style="background:#d1a032"></i>Mustard</li><li style="--i:3"><i style="background:#b06a3b"></i>Cedar</li><li style="--i:4"><i style="background:#8a5530"></i>Teak</li><li style="--i:5"><i style="background:#c08a4e"></i>Honey cork</li><li style="--i:6"><i style="background:#ece8e1"></i>Terrazzo white</li></ul><h4>Design notes</h4><ol class="refine"><li>The conversation pit is lined in hard-wearing tomato-red wool so it works for children as well as parties.</li><li>Cork floors run through every room: warm underfoot, quiet and true to the period.</li><li>The bathroom is wrapped entirely in small teal mosaic, so it reads as one calm, jewel-like box.</li></ol></div></div></div></section><section class="cs-chapter" id="ol-rooms"><div class="shell"><div class="chapter-head reveal"><span class="chapter-num">03</span><div><span class="eyebrow">Room by room</span><h2>Each space, imagined then made real.</h2></div><p>Every room starts as a loose sketch to find the mood and ends as the finished design.</p></div><article class="room reveal" id="ol-room-living"><div class="room-head"><span class="room-num">03.1</span><div><h3>Living room</h3><p class="room-line">A sunken pit around the fire.</p></div></div><div class="room-steps two"><figure class="step-card"><span class="step-tag">1 · Sketch</span><img class="" data-img="orchard-lane/living-sketch.webp" alt="Living room sketch" loading=lazy data-name="living-sketch" onerror="imgMissing(this)"></figure><figure class="step-card draw-in"><span class="step-tag">2 · Final design</span><img class="" data-img="orchard-lane/living-render.webp" alt="Living room final design" loading=lazy data-name="living-render" onerror="imgMissing(this)"></figure></div><div class="room-body solo"><div class="room-copy"><p>The living room runs the length of the glass wall to the orchard. A sunken conversation pit, lined in tomato-red wool with mustard and teal cushions, sits in front of the pale brick fireplace and its cantilevered hearth bench. Cedar boards line the ceiling, cork covers the floor, and a teak sideboard holds the records.</p><ul><li>Sunken tomato-red conversation pit</li><li>Pale brick fireplace, cantilevered hearth</li><li>Cedar ceiling, glass wall to the orchard</li></ul></div></div></article><article class="room reveal" id="ol-room-kitchen"><div class="room-head"><span class="room-num">03.2</span><div><h3>Kitchen &amp; dining</h3><p class="room-line">Teak, red tiles and the orchard.</p></div></div><div class="room-steps two"><figure class="step-card"><span class="step-tag">1 · Sketch</span><img class="" data-img="orchard-lane/kitchen-sketch.webp" alt="Kitchen &amp; dining sketch" loading=lazy data-name="kitchen-sketch" onerror="imgMissing(this)"></figure><figure class="step-card draw-in"><span class="step-tag">2 · Final design</span><img class="" data-img="orchard-lane/kitchen-render.webp" alt="Kitchen &amp; dining final design" loading=lazy data-name="kitchen-render" onerror="imgMissing(this)"></figure></div><div class="room-body solo"><div class="room-copy"><p>A long teak galley kitchen with white terrazzo worktops and a glossy tomato-red tiled splashback, open teak shelves and a teak peninsula with mustard leather stools. At the end, a round white dining table and teak chairs sit right against the glass, under a paper pendant.</p><ul><li>Teak galley, terrazzo worktops</li><li>Tomato-red glazed tile splashback</li><li>Dining table against the glass wall</li></ul></div></div></article><article class="room reveal" id="ol-room-bedroom"><div class="room-head"><span class="room-num">03.3</span><div><h3>Principal bedroom</h3><p class="room-line">Brick, teak and the trees.</p></div></div><div class="room-steps two"><figure class="step-card"><span class="step-tag">1 · Sketch</span><img class="" data-img="orchard-lane/bedroom-sketch.webp" alt="Principal bedroom sketch" loading=lazy data-name="bedroom-sketch" onerror="imgMissing(this)"></figure><figure class="step-card draw-in"><span class="step-tag">2 · Final design</span><img class="" data-img="orchard-lane/bedroom-render.webp" alt="Principal bedroom final design" loading=lazy data-name="bedroom-render" onerror="imgMissing(this)"></figure></div><div class="room-body solo"><div class="room-copy"><p>The principal bedroom has a low teak platform bed against the pale brick wall, a built-in teak wardrobe wall and a full-height glass wall softened by undyed linen curtains. A teal wool blanket, a mustard cushion and a red woven rug bring the palette in.</p><ul><li>Low teak platform bed</li><li>Built-in teak wardrobes</li><li>Glass wall with linen curtains</li></ul></div></div></article><article class="room reveal" id="ol-room-bathroom"><div class="room-head"><span class="room-num">03.4</span><div><h3>Bathroom</h3><p class="room-line">A box of teal mosaic.</p></div></div><div class="room-steps two"><figure class="step-card"><span class="step-tag">1 · Sketch</span><img class="" data-img="orchard-lane/bathroom-sketch.webp" alt="Bathroom sketch" loading=lazy data-name="bathroom-sketch" onerror="imgMissing(this)"></figure><figure class="step-card draw-in"><span class="step-tag">2 · Final design</span><img class="" data-img="orchard-lane/bathroom-render.webp" alt="Bathroom final design" loading=lazy data-name="bathroom-render" onerror="imgMissing(this)"></figure></div><div class="room-body solo"><div class="room-copy"><p>The bathroom is wrapped floor to ceiling in small teal mosaic tiles, with a built-in bath, a wall-hung teak vanity with a round mirror and a high frosted clerestory under the cedar ceiling. A mustard towel and a trailing plant finish it.</p><ul><li>Teal mosaic throughout</li><li>Wall-hung teak vanity, round mirror</li><li>Clerestory light, cedar ceiling</li></ul></div></div></article></div></section><section class="cs-final" id="ol-final"><div class="final-hero"><img class="" data-img="orchard-lane/kitchen-render.webp" alt="Orchard Lane House kitchen" loading=lazy data-name="kitchen-render" onerror="imgMissing(this)"><div class="shell final-copy"><span class="chapter-num light">04</span><span class="eyebrow">Final visualisations</span><h2>Orchard Lane House, complete.</h2></div></div><div class="hs"><div class="hs-sticky"><div class="gallery"><figure class="g-item" data-i="0" style="--i:0"><img class="" data-img="orchard-lane/living-render.webp" alt="Living room" loading=lazy data-name="living-render" onerror="imgMissing(this)"><figcaption>Living room</figcaption></figure><figure class="g-item" data-i="1" style="--i:1"><img class="" data-img="orchard-lane/kitchen-render.webp" alt="Kitchen &amp; dining" loading=lazy data-name="kitchen-render" onerror="imgMissing(this)"><figcaption>Kitchen &amp; dining</figcaption></figure><figure class="g-item" data-i="2" style="--i:2"><img class="" data-img="orchard-lane/bedroom-render.webp" alt="Principal bedroom" loading=lazy data-name="bedroom-render" onerror="imgMissing(this)"><figcaption>Principal bedroom</figcaption></figure><figure class="g-item" data-i="3" style="--i:3"><img class="" data-img="orchard-lane/bathroom-render.webp" alt="Bathroom" loading=lazy data-name="bathroom-render" onerror="imgMissing(this)"><figcaption>Bathroom</figcaption></figure></div></div></div></section><section class="cs-next"><div class="shell next-grid"><a class="next-card prev" href="#project-belgrave-house"><img class="" data-img="belgrave-house/living-render.webp" alt="Belgrave House" loading=lazy data-name="living-render" onerror="imgMissing(this)"><span>← Previous project</span><strong>Belgrave House</strong></a><a class="next-card" href="#project-still-house"><img class="" data-img="still-house/living-render.webp" alt="Still House" loading=lazy data-name="living-render" onerror="imgMissing(this)"><span>Next project →</span><strong>Still House</strong></a></div><div class="shell cs-cta reveal"><h2>Planning a home of your own?</h2><p>Full interiors, styling, staging and short-let set-ups across London and surrounding areas.</p><a class="btn dark" href="#contact">Start a project</a> <a class="btn" href="#portfolio">All projects</a></div></section></div></div>
+<div class="cs-modal" id="project-still-house" role="dialog" aria-modal="true" aria-label="Still House" hidden><div class="cs-bar"><button class="cs-close" type="button" aria-label="Close project">← All projects</button><div class="cs-title">Still House</div><a class="btn dark" href="#contact">Start a project</a></div><div class="cs-scroll"><section class="cs-hero"><img class="cs-hero-img" data-img="still-house/living-render.webp" alt="Still House living room" data-name="living-render" onerror="imgMissing(this)"><div class="cs-hero-copy shell"><span class="eyebrow">Concept project 02 · Art Deco villa</span><h1>Still House</h1><p>A 1930s Art Deco villa, warmed with terracotta, travertine and brass.</p></div><div class="cs-hero-tag">Highgate, London</div></section><div class="journey" role="navigation" aria-label="Project chapters"><div class="shell journey-inner"><a href="#sh-intro"><b>00</b>Introduction</a><a href="#sh-sketches"><b>01</b>Sketches</a><a href="#sh-development"><b>02</b>The palette</a><a href="#sh-rooms"><b>03</b>Room by room</a><a href="#sh-final"><b>04</b>Final visualisations</a></div><div class="journey-progress"><i></i></div></div><section class="cs-intro" id="sh-intro"><div class="shell cs-intro-grid"><div class="reveal"><span class="eyebrow">The brief</span><h2>A couple who collect 1930s design bought a white Art Deco villa in Highgate, with black steel windows and its original terrazzo floors hidden under carpet. They wanted the house to feel glamorous again, but warm, calm and lived-in, not a museum.</h2></div><div class="reveal"><span class="eyebrow">The concept</span><p>We uncovered and restored the house&#x27;s own character first: the steel Crittall windows, the stepped cornices, the cove-lit ceilings and the cream terrazzo with brass strips. Then we layered in warmth, with colour where the family gathers and calm natural stone where the day starts and ends.</p><p>The palette is terracotta, blush and cognac against travertine, warm greige and pale oak, with burr walnut and brushed brass as the period notes. A single emerald velvet headboard in the principal bedroom is the one jewel colour, so it really stands out.</p><p class="cs-context"><strong>Context.</strong> An existing 1930s Art Deco villa in Highgate with black steel Crittall windows, original terrazzo floors and a large garden. Our brief covered the full interior: restoration, colour, kitchen and bathroom design, joinery, lighting and furniture.</p></div></div><div class="shell"><dl class="facts reveal"><div><dt>Location</dt><dd>Highgate, London</dd></div><div><dt>Type</dt><dd>Art Deco villa</dd></div><div><dt>Rooms</dt><dd>4 bedrooms</dd></div><div><dt>Status</dt><dd>Concept project</dd></div><div><dt>Year</dt><dd>2026</dd></div></dl><p class="concept-note">This is a concept project created by Studio Remi to show our interior design process, from first idea to finished rooms. The house, clients and images are illustrative.</p></div></section><section class="cs-chapter" id="sh-sketches"><div class="shell"><div class="chapter-head reveal"><span class="chapter-num">01</span><div><span class="eyebrow">Initial concept &amp; sketches</span><h2>It starts with a pencil.</h2></div><p>Every project begins on paper: loose sketches of the rooms, the light, the colours and the view, long before anything is final.</p></div><div class="sketch-grid"><figure class="paper reveal"><img class="" data-img="still-house/kitchen-sketch.webp" alt="Kitchen concept sketch" loading=lazy data-name="kitchen-sketch" onerror="imgMissing(this)"><figcaption>First sketch · the kitchen</figcaption></figure><figure class="paper reveal"><img class="" data-img="still-house/bedroom-sketch.webp" alt="Bedroom concept sketch" loading=lazy data-name="bedroom-sketch" onerror="imgMissing(this)"><figcaption>First sketch · the bedroom</figcaption></figure></div><div class="ideas"><article class="idea reveal"><span>01</span><h3>Uncover the original</h3><p>Terrazzo, cornices, cove lighting and steel windows are restored before anything new is added.</p></article><article class="idea reveal"><span>02</span><h3>Warm colour, calm stone</h3><p>Terracotta and blush in the living spaces; travertine, greige and oak in the kitchen and bathroom.</p></article><article class="idea reveal"><span>03</span><h3>Period craft, used lightly</h3><p>Burr walnut, fluted glass and brass bring back the 1930s without turning the house into a set.</p></article></div></div></section><section class="cs-chapter alt" id="sh-development"><div class="shell"><div class="chapter-head reveal"><span class="chapter-num">02</span><div><span class="eyebrow">The palette</span><h2>From sketch to a scheme.</h2></div><p>The sketches become a scheme: colour, pattern, materials, lighting and furniture, tested against how the clients will actually live until every choice has a reason.</p></div><div class="materials reveal"><figure class="mat-img"><img class="" data-img="still-house/materials.webp" alt="Material sample board" loading=lazy data-name="materials" onerror="imgMissing(this)"></figure><div class="mat-copy"><span class="eyebrow">Material study</span><h3>A short palette, used well.</h3><ul class="swatches"><li style="--i:0"><i style="background:#b5503c"></i>Terracotta</li><li style="--i:1"><i style="background:#e8bfb4"></i>Blush pink</li><li style="--i:2"><i style="background:#7a3a24"></i>Cognac velvet</li><li style="--i:3"><i style="background:#e3d3b8"></i>Travertine</li><li style="--i:4"><i style="background:#7a4a26"></i>Burr walnut</li><li style="--i:5"><i style="background:#b08d57"></i>Brass</li></ul><h4>Design notes</h4><ol class="refine"><li>The living-room TV sits on a long, low walnut console, so the wall reads as art and joinery rather than a screen.</li><li>The kitchen island is clad in pale oak with a travertine top, a soft contrast to the greige Shaker cabinets.</li><li>In the bathroom one brass-framed mirror is centred over the vanity, with glass wall lights either side.</li></ol></div></div></div></section><section class="cs-chapter" id="sh-rooms"><div class="shell"><div class="chapter-head reveal"><span class="chapter-num">03</span><div><span class="eyebrow">Room by room</span><h2>Each space, imagined then made real.</h2></div><p>Every room starts as a loose sketch to find the mood and ends as the finished design.</p></div><article class="room reveal" id="sh-room-living"><div class="room-head"><span class="room-num">03.1</span><div><h3>Living room</h3><p class="room-line">Terracotta walls and a garden view.</p></div></div><div class="room-steps two"><figure class="step-card"><span class="step-tag">1 · Sketch</span><img class="" data-img="still-house/living-sketch.webp" alt="Living room sketch" loading=lazy data-name="living-sketch" onerror="imgMissing(this)"></figure><figure class="step-card draw-in"><span class="step-tag">2 · Final design</span><img class="" data-img="still-house/living-render.webp" alt="Living room final design" loading=lazy data-name="living-render" onerror="imgMissing(this)"></figure></div><div class="room-body solo"><div class="room-copy"><p>The living room is wrapped in terracotta plaster under a cove-lit stepped ceiling, with a wide steel-framed window onto the garden. A blush sofa and cognac velvet armchairs gather round a burr-walnut coffee table on a scalloped terracotta rug, over the restored cream terrazzo with brass strips. A long walnut console keeps the TV wall low and calm, with brass picture lights over abstract art.</p><ul><li>Terracotta plaster, cove-lit ceiling</li><li>Blush sofa, cognac velvet armchairs, burr-walnut table</li><li>Restored terrazzo with brass strips</li></ul></div></div></article><article class="room reveal" id="sh-room-kitchen"><div class="room-head"><span class="room-num">03.2</span><div><h3>Kitchen</h3><p class="room-line">Greige Shaker, oak and travertine.</p></div></div><div class="room-steps two"><figure class="step-card"><span class="step-tag">1 · Sketch</span><img class="" data-img="still-house/kitchen-sketch.webp" alt="Kitchen sketch" loading=lazy data-name="kitchen-sketch" onerror="imgMissing(this)"></figure><figure class="step-card draw-in"><span class="step-tag">2 · Final design</span><img class="" data-img="still-house/kitchen-render.webp" alt="Kitchen final design" loading=lazy data-name="kitchen-render" onerror="imgMissing(this)"></figure></div><div class="room-body solo"><div class="room-copy"><p>Warm greige Shaker cabinets with slim brass handles run around the room under a stepped cornice, with travertine-look walls and worktops. A pale oak island with a stone top and brass-framed bar stools sits on the cream terrazzo, under fluted-glass pendants. The sink is set beneath the original Art Deco steel window, looking out to the garden.</p><ul><li>Greige Shaker cabinets, brass handles</li><li>Pale oak island, fluted-glass pendants</li><li>Sink under the original steel window</li></ul></div></div></article><article class="room reveal" id="sh-room-bedroom"><div class="room-head"><span class="room-num">03.3</span><div><h3>Principal bedroom</h3><p class="room-line">Blush walls, an emerald headboard.</p></div></div><div class="room-steps two"><figure class="step-card"><span class="step-tag">1 · Sketch</span><img class="" data-img="still-house/bedroom-sketch.webp" alt="Principal bedroom sketch" loading=lazy data-name="bedroom-sketch" onerror="imgMissing(this)"></figure><figure class="step-card draw-in"><span class="step-tag">2 · Final design</span><img class="" data-img="still-house/bedroom-render.webp" alt="Principal bedroom final design" loading=lazy data-name="bedroom-render" onerror="imgMissing(this)"></figure></div><div class="room-body solo"><div class="room-copy"><p>The principal bedroom is wrapped in soft blush plaster with a stepped cornice and a curved Crittall bay. A tall scalloped emerald velvet headboard, burr-walnut bedside cabinets, glass lamps and a scalloped rug on herringbone parquet give it quiet glamour.</p><ul><li>Blush plaster, curved Crittall bay</li><li>Scalloped emerald velvet headboard</li><li>Burr-walnut bedside cabinets</li></ul></div></div></article><article class="room reveal" id="sh-room-bathroom"><div class="room-head"><span class="room-num">03.4</span><div><h3>Bathroom</h3><p class="room-line">Travertine, oak and brass.</p></div></div><div class="room-steps two"><figure class="step-card"><span class="step-tag">1 · Sketch</span><img class="" data-img="still-house/bathroom-sketch.webp" alt="Bathroom sketch" loading=lazy data-name="bathroom-sketch" onerror="imgMissing(this)"></figure><figure class="step-card draw-in"><span class="step-tag">2 · Final design</span><img class="" data-img="still-house/bathroom-render.webp" alt="Bathroom final design" loading=lazy data-name="bathroom-render" onerror="imgMissing(this)"></figure></div><div class="room-body solo"><div class="room-copy"><p>Honed travertine lines the walls up to a painted cornice. A freestanding bath with a brass floor-standing tap sits under a steel window glazed in reeded glass for privacy, and a floating pale-oak vanity with a stone top has one brass-framed mirror centred above, between two glass wall lights.</p><ul><li>Honed travertine walls</li><li>Freestanding bath under reeded glass</li><li>Floating oak vanity, brass mirror</li></ul></div></div></article></div></section><section class="cs-final" id="sh-final"><div class="final-hero"><img class="" data-img="still-house/kitchen-render.webp" alt="Still House kitchen" loading=lazy data-name="kitchen-render" onerror="imgMissing(this)"><div class="shell final-copy"><span class="chapter-num light">04</span><span class="eyebrow">Final visualisations</span><h2>Still House, complete.</h2></div></div><div class="hs"><div class="hs-sticky"><div class="gallery"><figure class="g-item" data-i="0" style="--i:0"><img class="" data-img="still-house/living-render.webp" alt="Living room" loading=lazy data-name="living-render" onerror="imgMissing(this)"><figcaption>Living room</figcaption></figure><figure class="g-item" data-i="1" style="--i:1"><img class="" data-img="still-house/kitchen-render.webp" alt="Kitchen" loading=lazy data-name="kitchen-render" onerror="imgMissing(this)"><figcaption>Kitchen</figcaption></figure><figure class="g-item" data-i="2" style="--i:2"><img class="" data-img="still-house/bedroom-render.webp" alt="Principal bedroom" loading=lazy data-name="bedroom-render" onerror="imgMissing(this)"><figcaption>Principal bedroom</figcaption></figure><figure class="g-item" data-i="3" style="--i:3"><img class="" data-img="still-house/bathroom-render.webp" alt="Bathroom" loading=lazy data-name="bathroom-render" onerror="imgMissing(this)"><figcaption>Bathroom</figcaption></figure></div></div></div></section><section class="cs-next"><div class="shell next-grid"><a class="next-card prev" href="#project-orchard-lane"><img class="" data-img="orchard-lane/living-render.webp" alt="Orchard Lane House" loading=lazy data-name="living-render" onerror="imgMissing(this)"><span>← Previous project</span><strong>Orchard Lane House</strong></a><a class="next-card" href="#project-linea-house"><img class="" data-img="linea-house/living-render.webp" alt="Linea House" loading=lazy data-name="living-render" onerror="imgMissing(this)"><span>Next project →</span><strong>Linea House</strong></a></div><div class="shell cs-cta reveal"><h2>Planning a home of your own?</h2><p>Full interiors, styling, staging and short-let set-ups across London and surrounding areas.</p><a class="btn dark" href="#contact">Start a project</a> <a class="btn" href="#portfolio">All projects</a></div></section></div></div>
+<div class="cs-modal" id="project-linea-house" role="dialog" aria-modal="true" aria-label="Linea House" hidden><div class="cs-bar"><button class="cs-close" type="button" aria-label="Close project">← All projects</button><div class="cs-title">Linea House</div><a class="btn dark" href="#contact">Start a project</a></div><div class="cs-scroll"><section class="cs-hero"><img class="cs-hero-img" data-img="linea-house/living-render.webp" alt="Linea House living room" data-name="living-render" onerror="imgMissing(this)"><div class="cs-hero-copy shell"><span class="eyebrow">Concept project 03 · Minimalist modern townhouse</span><h1>Linea House</h1><p>A calm, gallery-like townhouse in warm minimalism.</p></div><div class="cs-hero-tag">Primrose Hill, London</div></section><div class="journey" role="navigation" aria-label="Project chapters"><div class="shell journey-inner"><a href="#ln-intro"><b>00</b>Introduction</a><a href="#ln-sketches"><b>01</b>Sketches</a><a href="#ln-development"><b>02</b>The palette</a><a href="#ln-rooms"><b>03</b>Room by room</a><a href="#ln-final"><b>04</b>Final visualisations</a></div><div class="journey-progress"><i></i></div></div><section class="cs-intro" id="ln-intro"><div class="shell cs-intro-grid"><div class="reveal"><span class="eyebrow">The brief</span><h2>A couple who work in the arts wanted their remodelled Primrose Hill townhouse to feel like a quiet gallery they could live in: nothing extra, everything perfect, and warm rather than cold.</h2></div><div class="reveal"><span class="eyebrow">The concept</span><p>We reduced the house to a few beautiful materials: limewashed plaster, pale oak, honed travertine and dark-stained oak, with very slim black steel glazing onto the walled garden. Light comes from hidden slots in flush ceilings, so the rooms glow without a single visible fitting.</p><p>Furniture is low, sculptural and few. Bone bouclé, travertine and oak set a soft, tactile base, and one deep olive-green accent runs through the house, from the lounge chairs to the bedroom throw and the bathroom towels.</p><p class="cs-context"><strong>Context.</strong> An existing Primrose Hill townhouse, remodelled behind its period front with tall slim steel windows onto a walled garden. Our brief covered the full interior: materials, kitchen and bathroom design, joinery, lighting, furniture and styling.</p></div></div><div class="shell"><dl class="facts reveal"><div><dt>Location</dt><dd>Primrose Hill, London</dd></div><div><dt>Type</dt><dd>Minimalist modern townhouse</dd></div><div><dt>Rooms</dt><dd>3 bedrooms</dd></div><div><dt>Status</dt><dd>Concept project</dd></div><div><dt>Year</dt><dd>2026</dd></div></dl><p class="concept-note">This is a concept project created by Studio Remi to show our interior design process, from first idea to finished rooms. The house, clients and images are illustrative.</p></div></section><section class="cs-chapter" id="ln-sketches"><div class="shell"><div class="chapter-head reveal"><span class="chapter-num">01</span><div><span class="eyebrow">Initial concept &amp; sketches</span><h2>It starts with a pencil.</h2></div><p>Every project begins on paper: loose sketches of the rooms, the light, the colours and the view, long before anything is final.</p></div><div class="sketch-grid"><figure class="paper reveal"><img class="" data-img="linea-house/kitchen-sketch.webp" alt="Kitchen concept sketch" loading=lazy data-name="kitchen-sketch" onerror="imgMissing(this)"><figcaption>First sketch · the kitchen</figcaption></figure><figure class="paper reveal"><img class="" data-img="linea-house/bedroom-sketch.webp" alt="Bedroom concept sketch" loading=lazy data-name="bedroom-sketch" onerror="imgMissing(this)"><figcaption>First sketch · the bedroom</figcaption></figure></div><div class="ideas"><article class="idea reveal"><span>01</span><h3>Fewer, better things</h3><p>Every object earns its place; storage is built in and invisible.</p></article><article class="idea reveal"><span>02</span><h3>Warm, not cold</h3><p>Limewash, oak and travertine make minimalism soft and tactile.</p></article><article class="idea reveal"><span>03</span><h3>One quiet colour</h3><p>A single olive accent ties the whole house together.</p></article></div></div></section><section class="cs-chapter alt" id="ln-development"><div class="shell"><div class="chapter-head reveal"><span class="chapter-num">02</span><div><span class="eyebrow">The palette</span><h2>From sketch to a scheme.</h2></div><p>The sketches become a scheme: colour, pattern, materials, lighting and furniture, tested against how the clients will actually live until every choice has a reason.</p></div><div class="materials reveal"><figure class="mat-img"><img class="" data-img="linea-house/materials.webp" alt="Material sample board" loading=lazy data-name="materials" onerror="imgMissing(this)"></figure><div class="mat-copy"><span class="eyebrow">Material study</span><h3>A short palette, used well.</h3><ul class="swatches"><li style="--i:0"><i style="background:#ece6dc"></i>Limewash white</li><li style="--i:1"><i style="background:#d8c4a4"></i>Pale oak</li><li style="--i:2"><i style="background:#d9c9ad"></i>Travertine</li><li style="--i:3"><i style="background:#3a2c22"></i>Dark oak</li><li style="--i:4"><i style="background:#4b5226"></i>Olive</li><li style="--i:5"><i style="background:#e6dfd2"></i>Bone</li></ul><h4>Design notes</h4><ol class="refine"><li>The TV is set flush into the plaster above the travertine fire bench, so the living room stays calm.</li><li>Wardrobes are a full wall of handleless oak panels.</li><li>The bathroom is wrapped in travertine slabs, with one mirror exactly as wide as the basin.</li></ol></div></div></div></section><section class="cs-chapter" id="ln-rooms"><div class="shell"><div class="chapter-head reveal"><span class="chapter-num">03</span><div><span class="eyebrow">Room by room</span><h2>Each space, imagined then made real.</h2></div><p>Every room starts as a loose sketch to find the mood and ends as the finished design.</p></div><article class="room reveal" id="ln-room-living"><div class="room-head"><span class="room-num">03.1</span><div><h3>Living room</h3><p class="room-line">Limewash, travertine and olive.</p></div></div><div class="room-steps two"><figure class="step-card"><span class="step-tag">1 · Sketch</span><img class="" data-img="linea-house/living-sketch.webp" alt="Living room sketch" loading=lazy data-name="living-sketch" onerror="imgMissing(this)"></figure><figure class="step-card draw-in"><span class="step-tag">2 · Final design</span><img class="" data-img="linea-house/living-render.webp" alt="Living room final design" loading=lazy data-name="living-render" onerror="imgMissing(this)"></figure></div><div class="room-body solo"><div class="room-copy"><p>The living room is a calm, gallery-like space: limewashed walls, a long travertine fire bench with a TV set flush into the plaster above, a low bouclé sofa, a sculptural travertine table, a pair of dark oak lounge chairs in olive wool and one large charcoal artwork, all facing a tall steel window to the walled garden.</p><ul><li>Limewashed walls, hidden light slots</li><li>Travertine fire bench, flush TV</li><li>Olive lounge chairs, bouclé sofa</li></ul></div></div></article><article class="room reveal" id="ln-room-kitchen"><div class="room-head"><span class="room-num">03.2</span><div><h3>Kitchen &amp; dining</h3><p class="room-line">Pale oak and a travertine island.</p></div></div><div class="room-steps two"><figure class="step-card"><span class="step-tag">1 · Sketch</span><img class="" data-img="linea-house/kitchen-sketch.webp" alt="Kitchen &amp; dining sketch" loading=lazy data-name="kitchen-sketch" onerror="imgMissing(this)"></figure><figure class="step-card draw-in"><span class="step-tag">2 · Final design</span><img class="" data-img="linea-house/kitchen-render.webp" alt="Kitchen &amp; dining final design" loading=lazy data-name="kitchen-render" onerror="imgMissing(this)"></figure></div><div class="room-body solo"><div class="room-copy"><p>Handleless pale-oak cabinetry runs the length of the room with a thin travertine worktop and splashback. A monolithic travertine island with olive stools faces a long dark-oak dining table under one linear pendant, in front of the steel window to the garden.</p><ul><li>Handleless pale-oak cabinetry</li><li>Monolithic travertine island</li><li>Dark-oak dining table, linear pendant</li></ul></div></div></article><article class="room reveal" id="ln-room-bedroom"><div class="room-head"><span class="room-num">03.3</span><div><h3>Principal bedroom</h3><p class="room-line">Quiet, soft and tactile.</p></div></div><div class="room-steps two"><figure class="step-card"><span class="step-tag">1 · Sketch</span><img class="" data-img="linea-house/bedroom-sketch.webp" alt="Principal bedroom sketch" loading=lazy data-name="bedroom-sketch" onerror="imgMissing(this)"></figure><figure class="step-card draw-in"><span class="step-tag">2 · Final design</span><img class="" data-img="linea-house/bedroom-render.webp" alt="Principal bedroom final design" loading=lazy data-name="bedroom-render" onerror="imgMissing(this)"></figure></div><div class="room-body solo"><div class="room-copy"><p>A low bouclé bed with white and oatmeal linen and an olive wool throw, floating dark-oak bedside shelves with ceramic lamps, a full wall of handleless oak wardrobes and a tall steel window softened by sheer linen.</p><ul><li>Low bouclé bed, olive throw</li><li>Full wall of handleless oak wardrobes</li><li>Steel window with sheer linen</li></ul></div></div></article><article class="room reveal" id="ln-room-bathroom"><div class="room-head"><span class="room-num">03.4</span><div><h3>Bathroom</h3><p class="room-line">Wrapped in travertine.</p></div></div><div class="room-steps two"><figure class="step-card"><span class="step-tag">1 · Sketch</span><img class="" data-img="linea-house/bathroom-sketch.webp" alt="Bathroom sketch" loading=lazy data-name="bathroom-sketch" onerror="imgMissing(this)"></figure><figure class="step-card draw-in"><span class="step-tag">2 · Final design</span><img class="" data-img="linea-house/bathroom-render.webp" alt="Bathroom final design" loading=lazy data-name="bathroom-render" onerror="imgMissing(this)"></figure></div><div class="room-body solo"><div class="room-copy"><p>Large travertine slabs wrap the floor and walls. A stone bath sits under a high slot window, a floating dark-oak vanity has a travertine basin and one mirror exactly as wide as it, and a walk-in shower sits behind a single glass panel.</p><ul><li>Travertine slabs throughout</li><li>Stone bath under a slot window</li><li>Floating dark-oak vanity, brass taps</li></ul></div></div></article></div></section><section class="cs-final" id="ln-final"><div class="final-hero"><img class="" data-img="linea-house/kitchen-render.webp" alt="Linea House kitchen" loading=lazy data-name="kitchen-render" onerror="imgMissing(this)"><div class="shell final-copy"><span class="chapter-num light">04</span><span class="eyebrow">Final visualisations</span><h2>Linea House, complete.</h2></div></div><div class="hs"><div class="hs-sticky"><div class="gallery"><figure class="g-item" data-i="0" style="--i:0"><img class="" data-img="linea-house/living-render.webp" alt="Living room" loading=lazy data-name="living-render" onerror="imgMissing(this)"><figcaption>Living room</figcaption></figure><figure class="g-item" data-i="1" style="--i:1"><img class="" data-img="linea-house/kitchen-render.webp" alt="Kitchen &amp; dining" loading=lazy data-name="kitchen-render" onerror="imgMissing(this)"><figcaption>Kitchen &amp; dining</figcaption></figure><figure class="g-item" data-i="2" style="--i:2"><img class="" data-img="linea-house/bedroom-render.webp" alt="Principal bedroom" loading=lazy data-name="bedroom-render" onerror="imgMissing(this)"><figcaption>Principal bedroom</figcaption></figure><figure class="g-item" data-i="3" style="--i:3"><img class="" data-img="linea-house/bathroom-render.webp" alt="Bathroom" loading=lazy data-name="bathroom-render" onerror="imgMissing(this)"><figcaption>Bathroom</figcaption></figure></div></div></div></section><section class="cs-next"><div class="shell next-grid"><a class="next-card prev" href="#project-still-house"><img class="" data-img="still-house/living-render.webp" alt="Still House" loading=lazy data-name="living-render" onerror="imgMissing(this)"><span>← Previous project</span><strong>Still House</strong></a><a class="next-card" href="#project-belgrave-house"><img class="" data-img="belgrave-house/living-render.webp" alt="Belgrave House" loading=lazy data-name="living-render" onerror="imgMissing(this)"><span>Next project →</span><strong>Belgrave House</strong></a></div><div class="shell cs-cta reveal"><h2>Planning a home of your own?</h2><p>Full interiors, styling, staging and short-let set-ups across London and surrounding areas.</p><a class="btn dark" href="#contact">Start a project</a> <a class="btn" href="#portfolio">All projects</a></div></section></div></div>
+<div class="cs-modal" id="project-belgrave-house" role="dialog" aria-modal="true" aria-label="Belgrave House" hidden><div class="cs-bar"><button class="cs-close" type="button" aria-label="Close project">← All projects</button><div class="cs-title">Belgrave House</div><a class="btn dark" href="#contact">Start a project</a></div><div class="cs-scroll"><section class="cs-hero"><img class="cs-hero-img" data-img="belgrave-house/living-render.webp" alt="Belgrave House drawing room" data-name="living-render" onerror="imgMissing(this)"><div class="cs-hero-copy shell"><span class="eyebrow">Concept project 04 · Victorian townhouse</span><h1>Belgrave House</h1><p>A traditional English townhouse with true Victorian interiors.</p></div><div class="cs-hero-tag">Kensington, London</div></section><div class="journey" role="navigation" aria-label="Project chapters"><div class="shell journey-inner"><a href="#bg-intro"><b>00</b>Introduction</a><a href="#bg-sketches"><b>01</b>Sketches</a><a href="#bg-development"><b>02</b>The palette</a><a href="#bg-rooms"><b>03</b>Room by room</a><a href="#bg-final"><b>04</b>Final visualisations</a></div><div class="journey-progress"><i></i></div></div><section class="cs-intro" id="bg-intro"><div class="shell cs-intro-grid"><div class="reveal"><span class="eyebrow">The brief</span><h2>A family bought a tall white-stucco Kensington townhouse whose Victorian rooms had been stripped and painted white. They wanted them returned to how they were meant to feel: rich, layered and properly Victorian, but comfortable for everyday family life.</h2></div><div class="reveal"><span class="eyebrow">The concept</span><p>We restored the original features first: deep plaster cornices, ceiling roses, picture rails, panelled doors, tall sash windows with working shutters, dark oak parquet and an encaustic-tiled kitchen floor. Then each room was dressed the Victorian way, with damask and floral papers below cream friezes, velvet, mahogany and brass.</p><p>The palette is olive green, claret red, gold and cream. Wallpapers stay on the walls and stop at the picture rail; curtains are plain velvet so the patterns never compete; paintings hang from the rail on brass chains, as they would have done.</p><p class="cs-context"><strong>Context.</strong> An existing mid-Victorian white-stucco townhouse in Kensington with a first-floor drawing room, tall sash windows and original plasterwork. Our brief covered the full interior: restoration, decoration, kitchen and bathroom design, lighting, furniture and styling.</p></div></div><div class="shell"><dl class="facts reveal"><div><dt>Location</dt><dd>Kensington, London</dd></div><div><dt>Type</dt><dd>Victorian townhouse</dd></div><div><dt>Rooms</dt><dd>4 bedrooms</dd></div><div><dt>Status</dt><dd>Concept project</dd></div><div><dt>Year</dt><dd>2026</dd></div></dl><p class="concept-note">This is a concept project created by Studio Remi to show our interior design process, from first idea to finished rooms. The house, clients and images are illustrative.</p></div></section><section class="cs-chapter" id="bg-sketches"><div class="shell"><div class="chapter-head reveal"><span class="chapter-num">01</span><div><span class="eyebrow">Initial concept &amp; sketches</span><h2>It starts with a pencil.</h2></div><p>Every project begins on paper: loose sketches of the rooms, the light, the colours and the view, long before anything is final.</p></div><div class="sketch-grid"><figure class="paper reveal"><img class="" data-img="belgrave-house/kitchen-sketch.webp" alt="Kitchen concept sketch" loading=lazy data-name="kitchen-sketch" onerror="imgMissing(this)"><figcaption>First sketch · the kitchen</figcaption></figure><figure class="paper reveal"><img class="" data-img="belgrave-house/bedroom-sketch.webp" alt="Bedroom concept sketch" loading=lazy data-name="bedroom-sketch" onerror="imgMissing(this)"><figcaption>First sketch · the bedroom</figcaption></figure></div><div class="ideas"><article class="idea reveal"><span>01</span><h3>Restore the bones</h3><p>Cornices, roses, shutters and floors are repaired before anything is added.</p></article><article class="idea reveal"><span>02</span><h3>Dress it the Victorian way</h3><p>Damask and floral papers, velvet, mahogany, brass and gilt.</p></article><article class="idea reveal"><span>03</span><h3>Comfortable, not a museum</h3><p>A family kitchen, a soft bedroom and a bathroom that works every day.</p></article></div></div></section><section class="cs-chapter alt" id="bg-development"><div class="shell"><div class="chapter-head reveal"><span class="chapter-num">02</span><div><span class="eyebrow">The palette</span><h2>From sketch to a scheme.</h2></div><p>The sketches become a scheme: colour, pattern, materials, lighting and furniture, tested against how the clients will actually live until every choice has a reason.</p></div><div class="materials reveal"><figure class="mat-img"><img class="" data-img="belgrave-house/materials.webp" alt="Material sample board" loading=lazy data-name="materials" onerror="imgMissing(this)"></figure><div class="mat-copy"><span class="eyebrow">Material study</span><h3>A short palette, used well.</h3><ul class="swatches"><li style="--i:0"><i style="background:#5b5a2a"></i>Olive</li><li style="--i:1"><i style="background:#6e1f2a"></i>Claret</li><li style="--i:2"><i style="background:#b58b3c"></i>Gold</li><li style="--i:3"><i style="background:#efe6d2"></i>Cream</li><li style="--i:4"><i style="background:#5a2a1c"></i>Mahogany</li><li style="--i:5"><i style="background:#e9e8e4"></i>Carrara</li></ul><h4>Design notes</h4><ol class="refine"><li>Paintings hang from the picture rail on brass chains, as they would have in the 1860s.</li><li>The kitchen range sits in the old chimney recess, with a mantel shelf above.</li><li>In the bathroom one oval gilt mirror hangs over the pedestal basin.</li></ol></div></div></div></section><section class="cs-chapter" id="bg-rooms"><div class="shell"><div class="chapter-head reveal"><span class="chapter-num">03</span><div><span class="eyebrow">Room by room</span><h2>Each space, imagined then made real.</h2></div><p>Every room starts as a loose sketch to find the mood and ends as the finished design.</p></div><article class="room reveal" id="bg-room-living"><div class="room-head"><span class="room-num">03.1</span><div><h3>Drawing room</h3><p class="room-line">Olive damask and claret velvet.</p></div></div><div class="room-steps two"><figure class="step-card"><span class="step-tag">1 · Sketch</span><img class="" data-img="belgrave-house/living-sketch.webp" alt="Drawing room sketch" loading=lazy data-name="living-sketch" onerror="imgMissing(this)"></figure><figure class="step-card draw-in"><span class="step-tag">2 · Final design</span><img class="" data-img="belgrave-house/living-render.webp" alt="Drawing room final design" loading=lazy data-name="living-render" onerror="imgMissing(this)"></figure></div><div class="room-body solo"><div class="room-copy"><p>The first-floor drawing room has an olive and gold damask paper below a cream frieze, a deep cornice and a ceiling rose with a cut-glass chandelier. A carved marble fireplace with a gilt overmantel mirror, a claret velvet chesterfield, a pair of brocade button-back chairs and a Persian rug sit between tall sash windows with olive velvet curtains.</p><ul><li>Olive damask, cream frieze, ornate cornice</li><li>Marble fireplace, gilt overmantel</li><li>Claret chesterfield, Persian rug</li></ul></div></div></article><article class="room reveal" id="bg-room-kitchen"><div class="room-head"><span class="room-num">03.2</span><div><h3>Kitchen</h3><p class="room-line">Cream, olive and encaustic tiles.</p></div></div><div class="room-body"><div class="compare" aria-label="Drag to compare sketch and final design"><img class="" data-img="belgrave-house/kitchen-sketch.webp" alt="Kitchen sketch" loading=lazy data-name="kitchen-sketch" onerror="imgMissing(this)"><img class="cmp-after" data-img="belgrave-house/kitchen-render.webp" alt="Kitchen final design" loading=lazy data-name="kitchen-render" onerror="imgMissing(this)"><input type="range" min="0" max="100" value="100" aria-label="Compare sketch and final design"><span class="cmp-l">Sketch</span><span class="cmp-r">Final design</span><span class="cmp-handle" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M9 6 3 12l6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="cmp-hint" aria-hidden="true">Drag to compare</span></div><div class="room-copy"><p>Cream panelled cabinets with brass cup handles and white marble worktops, a cream range set into the tiled chimney recess, a butler sink, a mahogany dresser of blue-and-white china, a mahogany table with bentwood chairs and an original-style geometric encaustic floor.</p><ul><li>Cream panelled cabinets, marble tops</li><li>Range in the chimney recess</li><li>Encaustic floor, mahogany dresser</li></ul></div></div></article><article class="room reveal" id="bg-room-bedroom"><div class="room-head"><span class="room-num">03.3</span><div><h3>Principal bedroom</h3><p class="room-line">Claret florals and mahogany.</p></div></div><div class="room-steps two"><figure class="step-card"><span class="step-tag">1 · Sketch</span><img class="" data-img="belgrave-house/bedroom-sketch.webp" alt="Principal bedroom sketch" loading=lazy data-name="bedroom-sketch" onerror="imgMissing(this)"></figure><figure class="step-card draw-in"><span class="step-tag">2 · Final design</span><img class="" data-img="belgrave-house/bedroom-render.webp" alt="Principal bedroom final design" loading=lazy data-name="bedroom-render" onerror="imgMissing(this)"></figure></div><div class="room-body solo"><div class="room-copy"><p>A claret and cream floral paper below a cream frieze, a carved mahogany bed with a claret velvet quilt, mahogany bedside tables with brass lamps, a small cast-iron tiled fireplace and plain olive velvet curtains at the tall sash window.</p><ul><li>Claret floral paper, cream frieze</li><li>Carved mahogany bed, velvet quilt</li><li>Cast-iron fireplace, olive curtains</li></ul></div></div></article><article class="room reveal" id="bg-room-bathroom"><div class="room-head"><span class="room-num">03.4</span><div><h3>Bathroom</h3><p class="room-line">An olive roll-top bath.</p></div></div><div class="room-body"><div class="compare" aria-label="Drag to compare sketch and final design"><img class="" data-img="belgrave-house/bathroom-sketch.webp" alt="Bathroom sketch" loading=lazy data-name="bathroom-sketch" onerror="imgMissing(this)"><img class="cmp-after" data-img="belgrave-house/bathroom-render.webp" alt="Bathroom final design" loading=lazy data-name="bathroom-render" onerror="imgMissing(this)"><input type="range" min="0" max="100" value="100" aria-label="Compare sketch and final design"><span class="cmp-l">Sketch</span><span class="cmp-r">Final design</span><span class="cmp-handle" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M9 6 3 12l6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="cmp-hint" aria-hidden="true">Drag to compare</span></div><div class="room-copy"><p>Cream metro tiles rise to a dado rail with olive paint above. An olive-painted claw-foot roll-top bath with brass taps sits under a tall sash with etched glass, beside a pedestal basin with an oval gilt mirror and a mahogany towel rail, on a black-and-white encaustic floor.</p><ul><li>Olive claw-foot roll-top bath</li><li>Cream metro tiles, olive walls</li><li>Encaustic floor, gilt mirror</li></ul></div></div></article></div></section><section class="cs-final" id="bg-final"><div class="final-hero"><img class="" data-img="belgrave-house/kitchen-render.webp" alt="Belgrave House kitchen" loading=lazy data-name="kitchen-render" onerror="imgMissing(this)"><div class="shell final-copy"><span class="chapter-num light">04</span><span class="eyebrow">Final visualisations</span><h2>Belgrave House, complete.</h2></div></div><div class="hs"><div class="hs-sticky"><div class="gallery"><figure class="g-item" data-i="0" style="--i:0"><img class="" data-img="belgrave-house/living-render.webp" alt="Drawing room" loading=lazy data-name="living-render" onerror="imgMissing(this)"><figcaption>Drawing room</figcaption></figure><figure class="g-item" data-i="1" style="--i:1"><img class="" data-img="belgrave-house/kitchen-render.webp" alt="Kitchen" loading=lazy data-name="kitchen-render" onerror="imgMissing(this)"><figcaption>Kitchen</figcaption></figure><figure class="g-item" data-i="2" style="--i:2"><img class="" data-img="belgrave-house/bedroom-render.webp" alt="Principal bedroom" loading=lazy data-name="bedroom-render" onerror="imgMissing(this)"><figcaption>Principal bedroom</figcaption></figure><figure class="g-item" data-i="3" style="--i:3"><img class="" data-img="belgrave-house/bathroom-render.webp" alt="Bathroom" loading=lazy data-name="bathroom-render" onerror="imgMissing(this)"><figcaption>Bathroom</figcaption></figure></div></div></div></section><section class="cs-next"><div class="shell next-grid"><a class="next-card prev" href="#project-linea-house"><img class="" data-img="linea-house/living-render.webp" alt="Linea House" loading=lazy data-name="living-render" onerror="imgMissing(this)"><span>← Previous project</span><strong>Linea House</strong></a><a class="next-card" href="#project-orchard-lane"><img class="" data-img="orchard-lane/living-render.webp" alt="Orchard Lane House" loading=lazy data-name="living-render" onerror="imgMissing(this)"><span>Next project →</span><strong>Orchard Lane House</strong></a></div><div class="shell cs-cta reveal"><h2>Planning a home of your own?</h2><p>Full interiors, styling, staging and short-let set-ups across London and surrounding areas.</p><a class="btn dark" href="#contact">Start a project</a> <a class="btn" href="#portfolio">All projects</a></div></section></div></div>
+<div class="lightbox" hidden><button class="lb-close" aria-label="Close">✕</button><button class="lb-prev" aria-label="Previous">‹</button><img alt=""><button class="lb-next" aria-label="Next">›</button><p></p></div>
+<script>window.SR_IMG={
+"belgrave-house/bathroom-render.webp":"images/WEBSITE%20NEW/BELGRAVE%20HOUSE/bathroom-render.webp",
+"belgrave-house/bathroom-sketch.webp":"images/WEBSITE%20NEW/BELGRAVE%20HOUSE/bathroom-sketch.webp",
+"belgrave-house/bedroom-render.webp":"images/WEBSITE%20NEW/BELGRAVE%20HOUSE/bedroom-render.webp",
+"belgrave-house/bedroom-sketch.webp":"images/WEBSITE%20NEW/BELGRAVE%20HOUSE/bedroom-sketch.webp",
+"belgrave-house/kitchen-render.webp":"images/WEBSITE%20NEW/BELGRAVE%20HOUSE/kitchen-render.webp",
+"belgrave-house/kitchen-sketch.webp":"images/WEBSITE%20NEW/BELGRAVE%20HOUSE/kitchen-sketch.webp",
+"belgrave-house/living-render.webp":"images/WEBSITE%20NEW/BELGRAVE%20HOUSE/living-render.png",
+"belgrave-house/living-sketch.webp":"images/WEBSITE%20NEW/BELGRAVE%20HOUSE/living-sketch.webp",
+"belgrave-house/materials.webp":"images/WEBSITE%20NEW/BELGRAVE%20HOUSE/materials.webp",
+"linea-house/bathroom-render.webp":"images/WEBSITE%20NEW/LINEA%20HOUSE/bathroom-render.webp",
+"linea-house/bathroom-sketch.webp":"images/WEBSITE%20NEW/LINEA%20HOUSE/bathroom-sketch.webp",
+"linea-house/bedroom-render.webp":"images/WEBSITE%20NEW/LINEA%20HOUSE/bedroom-render.webp",
+"linea-house/bedroom-sketch.webp":"images/WEBSITE%20NEW/LINEA%20HOUSE/bedroom-sketch.webp",
+"linea-house/kitchen-render.webp":"images/WEBSITE%20NEW/LINEA%20HOUSE/kitchen-render.webp",
+"linea-house/kitchen-sketch.webp":"images/WEBSITE%20NEW/LINEA%20HOUSE/kitchen-sketch.webp",
+"linea-house/living-render.webp":"images/WEBSITE%20NEW/LINEA%20HOUSE/living-render.webp",
+"linea-house/living-sketch.webp":"images/WEBSITE%20NEW/LINEA%20HOUSE/living-sketch.webp",
+"linea-house/materials.webp":"images/WEBSITE%20NEW/LINEA%20HOUSE/materials.webp",
+"orchard-lane/bathroom-render.webp":"images/WEBSITE%20NEW/ORCHARD%20LANE/SR_OL2-bathroom.webp",
+"orchard-lane/bathroom-sketch.webp":"images/WEBSITE%20NEW/ORCHARD%20LANE/SR_OL2-bathroom-sketch.jpeg",
+"orchard-lane/bedroom-render.webp":"images/WEBSITE%20NEW/ORCHARD%20LANE/SR_OL2-bedroom.webp",
+"orchard-lane/bedroom-sketch.webp":"images/WEBSITE%20NEW/ORCHARD%20LANE/SR_OL2-bedroom-sketch.jpeg",
+"orchard-lane/kitchen-render.webp":"images/WEBSITE%20NEW/ORCHARD%20LANE/SR_OL2-kitchen.webp",
+"orchard-lane/kitchen-sketch.webp":"images/WEBSITE%20NEW/ORCHARD%20LANE/SR_OL2-kitchen-sketch.jpeg",
+"orchard-lane/living-render.webp":"images/WEBSITE%20NEW/ORCHARD%20LANE/SR_OL2-living.png",
+"orchard-lane/living-sketch.webp":"images/WEBSITE%20NEW/ORCHARD%20LANE/SR_OL2-living-sketch.jpeg",
+"orchard-lane/materials.webp":"images/WEBSITE%20NEW/ORCHARD%20LANE/SR_OL2-materials.webp",
+"still-house/bathroom-render.webp":"images/WEBSITE%20NEW/STILL%20HOUSE/bathroom-render.png",
+"still-house/bathroom-sketch.webp":"images/WEBSITE%20NEW/STILL%20HOUSE/bathroom-sketch.png",
+"still-house/bedroom-render.webp":"images/WEBSITE%20NEW/STILL%20HOUSE/bedroom-render.webp",
+"still-house/bedroom-sketch.webp":"images/WEBSITE%20NEW/STILL%20HOUSE/bedroom-sketch.webp",
+"still-house/kitchen-render.webp":"images/WEBSITE%20NEW/STILL%20HOUSE/kitchen-render.png",
+"still-house/kitchen-sketch.webp":"images/WEBSITE%20NEW/STILL%20HOUSE/kitchen-sketch.png",
+"still-house/living-render.webp":"images/WEBSITE%20NEW/STILL%20HOUSE/living-render.png",
+"still-house/living-sketch.webp":"images/WEBSITE%20NEW/STILL%20HOUSE/living-sketch.png",
+"still-house/materials.webp":"images/WEBSITE%20NEW/STILL%20HOUSE/materials.png"
+};</script>
+<style>
+.cs-cursor{position:fixed;left:0;top:0;width:86px;height:86px;margin:-43px 0 0 -43px;border-radius:50%;background:#1c1b19;color:#fff;font:600 10px/86px Raleway,sans-serif;letter-spacing:.18em;text-align:center;text-transform:uppercase;pointer-events:none;z-index:10050;transform:scale(0);transition:transform .35s cubic-bezier(.25,.1,.25,1)}
+.cs-cursor.show{transform:scale(1)}
+.cs-wipe{position:fixed;inset:0;z-index:10040;background:#1c1b19;pointer-events:none;transform:translateY(100%);display:flex;align-items:center;justify-content:center}
+.cs-wipe b{font:400 clamp(40px,7vw,110px)/1 'DM Serif Display',serif;color:#f6f1e8;opacity:0}
+.cs-wipe.go{animation:csWipe 1.25s cubic-bezier(.76,0,.24,1) forwards}.cs-wipe.go b{animation:csWipeT 1.25s ease forwards}
+@keyframes csWipe{0%{transform:translateY(100%)}42%,58%{transform:translateY(0)}100%{transform:translateY(-100%)}}
+@keyframes csWipeT{0%,25%{opacity:0}45%,60%{opacity:1}80%,100%{opacity:0}}
+@media (hover:none){.cs-cursor{display:none}}
+</style><div class="cs-wipe" aria-hidden="true"><b></b></div>
+<script>
+/* ===== Concept projects inside V3: image library, project layers, chapters, drawings, compare, lightbox ===== */
+(function(){
+function fillImgs(root, skipModals){ root.querySelectorAll('img[data-img]').forEach(function(i){ if(skipModals && i.closest('.cs-modal')) return; if(!i.getAttribute('src')){ i.loading = 'lazy'; i.decoding = 'async'; i.src = SR_IMG[i.dataset.img] || ''; } }); }
+fillImgs(document, true);   /* project images load only when that project is opened */
+window.imgMissing = function(el){ var b = el.parentElement; el.style.visibility='hidden'; b.classList.add('img-missing'); b.setAttribute('data-missing','Image to come: '+(el.dataset.name||'')); };
+
+var lb = document.querySelector('.lightbox'), lbImg = lb.querySelector('img'), lbCap = lb.querySelector('p'), group = [], li = 0;
+function capOf(el){ var c = el.querySelector('figcaption,.step-tag'); return c ? c.textContent : ((el.querySelector('img')||{}).alt || ''); }
+function showLb(i, g){ if(g) group = g; li = (i + group.length) % group.length; var im = group[li].querySelector('[data-dp].active img') || group[li].querySelector('.dpanel.active img') || group[li].querySelector('img');
+  lbImg.src = im.currentSrc || im.src; lbImg.classList.toggle('is-drawing', /\.svg(\?|$)|svg\+xml/.test(im.src)); lbCap.textContent = capOf(group[li]); lb.hidden = false; }
+lb.querySelector('.lb-close').onclick = function(){ lb.hidden = true; };
+lb.querySelector('.lb-prev').onclick = function(e){ e.stopPropagation(); showLb(li-1); };
+lb.querySelector('.lb-next').onclick = function(e){ e.stopPropagation(); showLb(li+1); };
+lb.onclick = function(e){ if(e.target === lb) lb.hidden = true; };
+
+var ready = {};
+function init(m){
+  if (ready[m.id]) return; ready[m.id] = true; fillImgs(m);
+  var sc = m.querySelector('.cs-scroll');
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); } }); }, {root: sc, threshold: .06});
+  m.querySelectorAll('.reveal').forEach(function(e){ io.observe(e); });
+  var links = [].slice.call(m.querySelectorAll('.journey a')), bar = m.querySelector('.journey-progress i');
+  var chapters = links.map(function(a){ return m.querySelector(a.getAttribute('href')); });
+  function onScroll(){ var h = sc.scrollHeight - sc.clientHeight; bar.style.width = (sc.scrollTop / h * 100) + '%';
+    var cur = 0, top = sc.getBoundingClientRect().top; chapters.forEach(function(c, i){ if(c && c.getBoundingClientRect().top - top < sc.clientHeight * .35) cur = i; });
+    links.forEach(function(a, i){ a.classList.toggle('active', i === cur); }); }
+  sc.addEventListener('scroll', function(){ requestAnimationFrame(onScroll); }, {passive:true}); onScroll();
+  m.querySelectorAll('.dtab').forEach(function(t){ t.onclick = function(){
+    m.querySelectorAll('.dtab').forEach(function(x){ x.classList.remove('active'); });
+    m.querySelectorAll('[data-dp]').forEach(function(x){ x.classList.remove('active'); });
+    t.classList.add('active'); m.querySelector('[data-dp="'+t.dataset.d+'"]').classList.add('active'); }; });
+  m.querySelectorAll('.compare').forEach(function(c){ var r = c.querySelector('input'); var set = function(){ c.style.setProperty('--pos', r.value + '%'); }; r.addEventListener('input', set); r.addEventListener('pointerdown', function(){ c.classList.add('touched'); }); r.addEventListener('keydown', function(){ c.classList.add('touched'); }); set(); });
+  var items = [].slice.call(m.querySelectorAll('.g-item')); items.forEach(function(it, i){ it.onclick = function(){ showLb(i, items); }; });
+  m.querySelectorAll('.room-steps').forEach(function(row){ var cards = [].slice.call(row.children); cards.forEach(function(c, i){ c.onclick = function(){ showLb(i, cards); }; }); });
+  var singles = [].slice.call(m.querySelectorAll('.paper, .sheet.big, .mat-img, .options .sheet')); singles.forEach(function(c, i){ c.onclick = function(){ showLb(i, singles); }; });
+  m.querySelector('.cs-close').onclick = function(){ location.hash = 'portfolio'; };
+  /* ---- motion design (awwwards-inspired) ---- */
+  var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // headlines: words slide up from behind a mask
+  m.querySelectorAll('.chapter-head h2, .cs-hero-copy h1, .final-copy h2').forEach(function(h){
+    if (h.dataset.split) return; h.dataset.split = 1; var d = 0;
+    h.innerHTML = h.textContent.trim().split(/\s+/).map(function(w){ return '<span class="w"><span style="--d:' + (d++) + '">' + w + '</span></span>'; }).join(' ');
+    h.classList.add('split');
+  });
+  var heroH = m.querySelector('.cs-hero-copy h1'); setTimeout(function(){ heroH && heroH.classList.add('on'); }, 350);
+  m.querySelectorAll('.final-copy h2').forEach(function(h){ io.observe(h); });
+  // compare slider sweeps once when it comes into view
+  var sweep = new IntersectionObserver(function(es){ es.forEach(function(e){
+    if (!e.isIntersecting || calm) return; sweep.unobserve(e.target);
+    var c = e.target, r = c.querySelector('input'), t0 = performance.now(), D = 2600;
+    (function step(t){ if (c.classList.contains('touched')) return; var k = Math.min(1, (t - t0) / D);
+      var v = k < .5 ? 100 * Math.pow(1 - k * 2, 3) : 50 * (1 - Math.pow(1 - (k - .5) * 2, 3));
+      r.value = v; c.style.setProperty('--pos', v + '%'); if (k < 1) requestAnimationFrame(step); })(t0);
+  }); }, {root: sc, threshold: .45});
+  m.querySelectorAll('.compare').forEach(function(c){ sweep.observe(c); });
+  // horizontal pinned gallery, parallax dusk image, room titles that grow
+  var hs = m.querySelector('.hs'), track = hs && hs.querySelector('.gallery'), fh = m.querySelector('.final-hero img');
+  var titles = [].slice.call(m.querySelectorAll('.room-head h3'));
+  function sizeHs(){ if (!hs) return; if (innerWidth < 800 || calm){ hs.style.height = ''; track.style.transform = ''; hs.classList.add('flat'); return; }
+    hs.classList.remove('flat'); hs.style.height = (track.scrollWidth - sc.clientWidth + sc.clientHeight) + 'px'; }
+  function motion(){
+    var top = sc.getBoundingClientRect().top, vh = sc.clientHeight;
+    if (hs && !hs.classList.contains('flat')){ var r = hs.getBoundingClientRect(), span = hs.offsetHeight - vh;
+      var k = Math.max(0, Math.min(1, (top - r.top) / span)); track.style.transform = 'translateX(' + (-k * (track.scrollWidth - sc.clientWidth)) + 'px)';
+      if (r.top - top < vh) hs.classList.add('on'); }
+    if (calm) return;
+    if (fh){ var fr = fh.parentElement.getBoundingClientRect(); if (fr.bottom > top && fr.top < top + vh) fh.style.transform = 'scale(1.08) translateY(' + ((fr.top - top) / vh * -40) + 'px)'; }
+    titles.forEach(function(t){ var tr = t.getBoundingClientRect(), d = Math.abs(tr.top - top - vh * .45) / vh; t.style.transform = 'scale(' + (1 + .14 * Math.max(0, 1 - d * 1.6)) + ')'; });
+  }
+  sizeHs(); addEventListener('resize', function(){ sizeHs(); motion(); });
+  m.querySelectorAll('img').forEach(function(i){ i.addEventListener('load', sizeHs, {once:true}); });
+  sc.addEventListener('scroll', function(){ requestAnimationFrame(motion); }, {passive:true}); motion();
+  // "View" cursor over images
+  if (!calm && matchMedia('(hover:hover)').matches){ var cur = document.querySelector('.cs-cursor');
+    if (!cur){ cur = document.createElement('div'); cur.className = 'cs-cursor'; cur.textContent = 'View'; document.body.appendChild(cur);
+      addEventListener('mousemove', function(e){ cur.style.left = e.clientX + 'px'; cur.style.top = e.clientY + 'px'; }, {passive:true}); }
+    m.querySelectorAll('.g-item, .step-card, .paper, .mat-img').forEach(function(el){
+      el.addEventListener('mouseenter', function(){ cur.classList.add('show'); }); el.addEventListener('mouseleave', function(){ cur.classList.remove('show'); }); });
+    m.addEventListener('scroll', function(){ cur.classList.remove('show'); }, true); }
+  m.addEventListener('click', function(e){ var a = e.target.closest('a[href^="#"]'); if(!a) return; var id = a.getAttribute('href').slice(1);
+    var t = id && m.querySelector('#' + CSS.escape(id)); if(t){ e.preventDefault(); t.scrollIntoView({behavior:'smooth'}); } });
+}
+function closeAll(){ document.querySelectorAll('.cs-modal').forEach(function(m){ m.hidden = true; }); document.body.classList.remove('cs-open'); }
+function route(){
+  var h = location.hash.slice(1);
+  if (h.indexOf('project-') === 0){ var m = document.getElementById(h); if(!m) return;
+    var wipe = document.querySelector('.cs-wipe'); if (wipe && !matchMedia('(prefers-reduced-motion: reduce)').matches){ wipe.classList.remove('go'); void wipe.offsetWidth; wipe.classList.add('go'); wipe.querySelector('b').textContent = (m.querySelector('.cs-hero-copy h1')||{}).textContent || ''; }
+    closeAll(); m.hidden = false; document.body.classList.add('cs-open');
+    init(m); m.querySelector('.cs-scroll').scrollTop = 0; m.querySelector('.cs-close').focus({preventScroll:true}); return; }
+  if (document.body.classList.contains('cs-open')){ closeAll(); var t = h && document.getElementById(h); if(t){ document.documentElement.style.scrollBehavior='auto'; t.scrollIntoView(); document.documentElement.style.scrollBehavior=''; } }
+}
+addEventListener('hashchange', route); route();
+addEventListener('keydown', function(e){
+  if(!lb.hidden){ if(e.key==='Escape') lb.hidden = true; if(e.key==='ArrowLeft') showLb(li-1); if(e.key==='ArrowRight') showLb(li+1); return; }
+  if(e.key==='Escape' && document.body.classList.contains('cs-open')) location.hash = 'portfolio';
+});
+})();
+</script>
+<script>(function(){
+var calm=matchMedia('(prefers-reduced-motion: reduce)').matches,mob=function(){return innerWidth<=900};
+var clamp=function(v){return Math.max(0,Math.min(1,v))},ease=function(t){return 1-Math.pow(1-t,3)};
+document.getElementById('year').textContent=new Date().getFullYear();
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.sc-cta');if(!a)return;var sel=document.querySelector('#enquiryForm select');[].forEach.call(sel.options,function(o){if(o.text===a.dataset.svc)sel.value=o.value})});document.getElementById('enquiryForm').onsubmit=function(e){e.preventDefault();var f=e.target,m=document.getElementById('formMessage'),b=f.querySelector('button[type=submit]');b.disabled=true;b.textContent='Sending…';m.textContent='';
+fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))}).then(function(r){return r.json()}).then(function(d){if(d.success){m.textContent='Thank you, your enquiry has been sent. We will be in touch within two working days.';f.reset();}else{m.textContent='Sorry, something went wrong. Please email hello@studioremi.co.uk.';}}).catch(function(){m.textContent='Sorry, something went wrong. Please email hello@studioremi.co.uk.';}).finally(function(){b.disabled=false;b.textContent='Send enquiry';});};
+var hdr=document.querySelector('.v5h');document.querySelector('.v5menu').onclick=function(){hdr.classList.toggle('open')};hdr.querySelectorAll('.v5nav a').forEach(function(a){a.addEventListener('click',function(){hdr.classList.remove('open')})});
+/* split hero headline */
+var h1=document.querySelector('.lead h1');h1.innerHTML=h1.textContent.split(' ').map(function(w,i){return '<span><span style="animation-delay:'+(0.15+i*0.07)+'s">'+w+'</span></span>'}).join(' ');
+/* sections with pinned scroll travel: height = how long they stay pinned */
+var reel=document.querySelector('.reel'),track=reel.querySelector('.track'),sl=[].slice.call(reel.querySelectorAll('.sl')),panels=[].slice.call(track.children);
+var bar=reel.querySelector('.bar i'),cnt=reel.querySelector('.cnt b'),hud=reel.querySelector('.hud');
+var say=document.querySelector('.say'),words=[].slice.call(say.querySelectorAll('.fill span'));
+var mimi=document.querySelector('.mimi'),mph=mimi.querySelector('.mimi-photo'),mimg=mph.querySelector('img'),mcopy=[].slice.call(mimi.querySelectorAll('.mimi-copy>*'));
+var serv=document.querySelector('.serv'),scards=[].slice.call(serv.querySelectorAll('.sc'));
+var proc=document.querySelector('.proc'),procFinal=proc.querySelector('.proc-media .final-reveal'),psteps=[].slice.call(proc.querySelectorAll('.proc-steps li')),pline=proc.querySelector('.proc-line i');
+var travel=0,LEN={say:1.4,mimi:1.6,serv:1.3,proc:2.2};
+function measure(){
+  if(mob()||calm){[reel,say,mimi,serv,proc].forEach(function(x){x.style.height='auto'});track.style.transform='';travel=0;sl.forEach(function(s){s.classList.add('on')});return;}
+  travel=Math.max(0,track.scrollWidth-innerWidth);reel.style.height=(innerHeight+travel)+'px';
+  say.style.height=(innerHeight*(1+LEN.say))+'px';mimi.style.height=(innerHeight*(1+LEN.mimi))+'px';serv.style.height=(innerHeight*(1+LEN.serv))+'px';proc.style.height=(innerHeight*(1+LEN.proc))+'px';
+}
+function prog(el){var r=el.getBoundingClientRect(),span=el.offsetHeight-innerHeight;return span>0?clamp(-r.top/span):0}
+function hex(h){h=h.replace('#','');return [0,2,4].map(function(i){return parseInt(h.substr(i,2),16)})}
+function deep(c){return c.map(function(v){return Math.round(v*.42+14)})}
+var pcol=panels.map(function(p){var b=p.dataset.bg||'#1c1917';return p.classList.contains('sl')?deep(hex(b)):hex(b)});
+var cur=[28,25,23],target=cur.slice(),last=-1;
+function frame(){
+  var mid=innerHeight*.5;
+  if(travel){var p=prog(reel);track.style.transform='translate3d('+(-p*travel).toFixed(1)+'px,0,0)';bar.style.width=(p*100)+'%';
+    /* which panel is centred */
+    var best=0,bd=1e9;panels.forEach(function(el,k){var r=el.getBoundingClientRect(),d=Math.abs(r.left+r.width/2-innerWidth/2);if(d<bd){bd=d;best=k}});
+    if(best!==last){last=best;sl.forEach(function(s){s.classList.toggle('on',s===panels[best])});var si=sl.indexOf(panels[best]);cnt.textContent=String(Math.max(1,si+1)).padStart(2,'0');hud.style.opacity=si<0?0:1;}
+    var rr=reel.getBoundingClientRect();if(rr.top<mid&&rr.bottom>mid)target=pcol[best];
+  }
+  [say,mimi,serv,proc,document.querySelector('.v5contact')].forEach(function(sec){var r=sec.getBoundingClientRect();if(r.top<mid&&r.bottom>mid)target=hex(sec.dataset.bg)});
+  if(!travel&&!calm){}
+  if(!(mob()||calm)){
+    var ps=prog(say),lit=Math.round(ease(clamp(ps*1.15))*words.length);words.forEach(function(w,i){w.classList.toggle('lit',i<lit)});
+    var pm=prog(mimi),a=ease(clamp(pm/0.45)),ins=30*(1-a);mph.style.clipPath='inset('+ins+'% '+ins+'% '+ins+'% '+ins+'% round 10px)';mimg.style.transform='scale('+(1.25-0.25*a)+')';
+    mcopy.forEach(function(el,i){var t=ease(clamp((pm-0.25-i*0.06)/0.25));el.style.opacity=t;el.style.transform='translateY('+(30*(1-t))+'px)'});
+    var pv=prog(serv);scards.forEach(function(c,i){var t=ease(clamp((pv-i*0.18)/0.3));c.style.opacity=t;c.style.transform='translateY('+(80*(1-t))+'px)';var im=c.querySelector('.sc-img img');im.style.transform='scale('+(1.15-0.15*t)+')';});
+    var pp=prog(proc);pline.style.width=(pp*100)+'%';psteps.forEach(function(li,i){li.classList.toggle('on',pp>=i/psteps.length-0.01)});
+  }
+  if(!calm){
+    var processProgress=mob()?clamp((innerHeight*.8-procFinal.parentElement.getBoundingClientRect().top)/(innerHeight*.5)):prog(proc);
+    var hiddenPercent=100*(1-clamp((processProgress-.08)/.84));
+    procFinal.style.clipPath='inset(0 0 0 '+hiddenPercent.toFixed(1)+'%)';
+  }
+  if(!document.body.classList.contains('cs-open')){for(var k=0;k<3;k++)cur[k]+=(target[k]-cur[k])*0.08;document.body.style.backgroundColor='rgb('+cur.map(Math.round).join(',')+')';}
+  requestAnimationFrame(frame);
+}
+measure();addEventListener('resize',measure);addEventListener('load',measure);requestAnimationFrame(frame);
+addEventListener('keydown',function(e){if(!travel||document.body.classList.contains('cs-open'))return;var r=reel.getBoundingClientRect();if(r.top>0||r.bottom<innerHeight)return;var step=travel/(panels.length-1),top=reel.offsetTop,i=last;
+  if(e.key==='ArrowRight'){e.preventDefault();scrollTo({top:top+Math.min(panels.length-1,i+1)*step,behavior:'smooth'})}if(e.key==='ArrowLeft'){e.preventDefault();scrollTo({top:top+Math.max(0,i-1)*step,behavior:'smooth'})}});
+})();</script></body></html>
